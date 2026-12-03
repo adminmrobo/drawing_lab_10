@@ -23,7 +23,8 @@
 python3 build/make_avatars.py    # 새 인물 임시 얼굴
 python3 build/build.py           # 페이지 + assets/panels.js
 python3 build/check_numbers.py   # 숫자 검산
-python3 build/make_requests.py   # 그림 요청 꾸러미(docs/*.zip, 59장)
+python3 build/make_requests.py   # 그림 요청문(docs/image_requests, 59장)
+python3 build/make_gpt_jobs.py   # GPT 이미지 API 작업 꾸러미(docs/gpt_jobs + zip) — 실행은 tools/gpt_images.py
 python3 build/make_og.py         # 공유 미리보기
 python3 build/check_pages.py     # 390·1280px, 콘솔 오류 (로컬 서버 8765)
 python3 build/check_missions.py  # 연습장 미션 (로컬 서버 8765)

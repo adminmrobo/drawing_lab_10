@@ -350,7 +350,7 @@ def make_section(P, pre=""):
         return ""
     refs = " · ".join(f'<a href="{pre}assets/refs/{f}" download>{f.replace(".png", "")}</a>' for f in REFS_DL)
     out = f"""<section class="room" id="make"><div class="wrap"><div class="roomno">{P['no']}부 · 직접 만들기</div><h2>프롬프트로 직접 만들어 보기</h2>
-<div class="box"><p>이 부에서 배운 원리를 그림 생성 AI(Genspark 등)로 직접 확인합니다. 실습은 두 가지입니다. <b>A</b>는 이 페이지 그림을 만드는 프롬프트(그림이 들어오면 그 그림을 만든 문장 그대로), <b>B</b>는 원리를 하나 빼거나 바꾼 비교용 문장입니다.</p>
+<div class="box"><p>이 부에서 배운 원리를 그림 생성 AI(GPT 이미지·Genspark 등)로 직접 확인합니다. 실습은 두 가지입니다. <b>A</b>는 이 페이지 그림을 만드는 프롬프트(그림이 들어오면 그 그림을 만든 문장 그대로), <b>B</b>는 원리를 하나 빼거나 바꾼 비교용 문장입니다.</p>
 <ol style="margin:6px 0 0;padding-left:20px"><li>새 대화를 열고 아래 '첨부'에 적힌 참고 그림을 올립니다.</li><li>A를 붙여 넣어 만들고, 확인표로 결과를 점검합니다.</li><li>B는 A를 만든 대화에 이어서 넣습니다. B 문장 끝의 'Same image. Change only: …' 줄이 바뀌는 한 가지입니다. 차이가 약하면 <b>새 대화</b>에서 같은 참고 그림을 첨부하고 B 문장 전체를 넣어 처음부터 만듭니다. 구도가 흔들리면 'keep the same framing'을 덧붙입니다.</li><li>결과는 매번 다릅니다. 확인표가 맞으면 성공입니다.</li></ol>
 <p class="hint" style="margin-top:8px">참고 그림 내려받기: {refs}</p></div>"""
     for i, t in enumerate(tasks, 1):
@@ -362,7 +362,7 @@ def make_section(P, pre=""):
         tip = f'<p class="hint">{E(t["tip"])}</p>' if t.get("tip") else ""
         out += f"""<div class="failcard" id="make{i}"><h3>실습 {i} · {E(t['title'])}</h3><p>{E(t['goal'])}</p>
 <div class="pair"><div class="promptbox"><b>A — 이 페이지 그림을 만드는 프롬프트</b><p class="hint">첨부: {E(att)}</p><pre>{E(A)}</pre><button type="button" class="btn copy">복사하기</button></div>
-<div>{art(t['key'], PROMPTS[t['key']][3], ar, "A 결과 — Genspark로 만든 그림", pre)}</div></div>
+<div>{art(t['key'], PROMPTS[t['key']][3], ar, "A 결과 — GPT 이미지 API로 만든 그림", pre)}</div></div>
 <div class="pair"><div class="promptbox"><b>{E(t['b_title'])}</b><p class="hint">첨부: {E(att)}</p><pre>{E(B)}</pre><button type="button" class="btn copy">복사하기</button></div><div>{art(t['b_key'], PROMPTS[t['b_key']][3], ar, "B 결과", pre)}</div></div>
 <h4>결과에서 확인할 것</h4><ol>{chk}</ol>{tip}{resbox(RESULT.get(t['key'], t['res']))}</div>"""
     return out + "</div></section>"
@@ -470,7 +470,7 @@ def build_index():
 <section id="source"><div class="wrap"><h2>원리와 출처</h2>
 <p>스튜디오 하드 디럭스 『デジタルツールで描く！感情があふれ出るキャラの表情の描き方』(マイナビ) 1장 기본편에서 원리만 가져왔습니다. 표정이 생기는 까닭, 기본 감정과 감정의 바퀴, 눈·눈썹·입, 표정에 관여하는 뼈와 근육, 나이와 주름, 여러 윤곽, 만화적 디폴메, 얼굴 아타리 잡는 법입니다. 책의 그림·문장·도식·구성 순서는 옮기지 않았고, 책의 어린이·학생 얼굴 예시는 쓰지 않았습니다. 같은 원리를 연구실의 성인 인물로 새로 만들었습니다.</p>
 <p>감정의 바퀴는 Plutchik(1980), 기본 감정은 Ekman·Friesen(1971), 표정의 근육 단위 기록은 Ekman·Friesen(1978)의 얼굴 움직임 부호화 체계, 기본 감정이 어디서나 같다는 주장에 반론을 낸 연구는 Barrett 외(2019), 평균과의 차이를 키우는 캐리커처는 Brennan(1985), 가려서 중요도를 재는 방법은 Zeiler·Fergus(2014), AI 부분 수정은 Rombach 외(2022)를 참고해 쉽게 풀었습니다. 표정 벡터·근육 식·주름 문턱·처짐 식 등은 이 편이 원리를 보이려고 만든 예시 모형입니다.</p>
-<p>실험의 얼굴은 모두 페이지 안에서 숫자로 직접 그립니다. 그림 59장(설정 시트 3장, 표지 8장은 16비트 RPG 픽셀풍, 본문 20·직접 만들기 20·실패 8장은 애니풍)은 Genspark로 만들 예정이며, 요청문은 저장소 docs/의 zip에 있습니다. 실험은 그림 없이도 모두 동작합니다.</p></div></section>
+<p>실험의 얼굴은 모두 페이지 안에서 숫자로 직접 그립니다. 그림 59장(설정 시트 3장, 표지 8장은 16비트 RPG 픽셀풍, 본문 20·직접 만들기 20·실패 8장은 애니풍)은 GPT 이미지 API(tools/gpt_images.py)로 만들 예정이며, 작업 꾸러미(jobs.jsonl)와 같은 문장의 요청문은 저장소 docs/의 zip에 있습니다. 실험은 그림 없이도 모두 동작합니다.</p></div></section>
 """
     s += kg_block("index", [P["file"] for P in PARTS] + ["practice/index.html"])
     s += footer()
