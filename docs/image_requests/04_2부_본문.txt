@@ -1,0 +1,51 @@
+# 구조 먼저 그리기 연구실 10 · 얼굴 기본편 — 그림 요청 04_2부_본문
+첨부할 참고 그림: doctor_sheet.png
+한 대화에서 아래 그림을 차례로 하나씩 만들어 주세요. 그림마다 파일 이름을 지켜 주세요.
+
+## b2_1_bones.webp  (2부 1단계 본문 · 02_muscle.html · 최종 1200×675 WebP)
+설명: 박사의 얼굴 세 장 — 손으로 광대·턱 모서리·눈썹 위를 짚는 모습, 같은 얼굴에 세 뼈만 연한 선으로 표시한 그림, 표시 없이 그림자만 넣은 완성 그림
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). Haru, Sia and Moa are adults in their twenties; Yeongmi is a woman in her mid-thirties with smooth skin; the Professor is an adult man in his thirties; modest outfits exactly as described.
+Layout: 3 bust portraits side by side in one row, identical framing and lighting, thin light-gray borders.
+Character: the Professor (adult male scientist in his thirties, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, round glasses), wearing white lab coat over a black vest, white shirt and black tie Keep exactly: white streak in the front of the hair, very thick eyebrows, round glasses.
+Panel 1: he touches his cheekbone with his fingers. Panel 2: same face with light pink guide lines only on the cheekbones, jaw corners and brow ridge. Panel 3: finished face with soft shadows under the cheekbones, no guide lines.
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character or any real person.
+
+## b2_2_pull.webp  (2부 2단계 본문 · 02_muscle.html · 최종 1200×675 WebP)
+설명: 박사의 입가 확대 네 장 — 활짝 웃음, 웃음을 참는 얼굴, 이를 악물고 입만 옆으로 벌린 얼굴, 입꼬리가 처진 얼굴
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). Haru, Sia and Moa are adults in their twenties; Yeongmi is a woman in her mid-thirties with smooth skin; the Professor is an adult man in his thirties; modest outfits exactly as described.
+Layout: four close-ups of the mouth and cheeks side by side.
+Character: the Professor (adult male scientist in his thirties, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, round glasses), wearing white lab coat over a black vest, white shirt and black tie Keep exactly: white streak in the front of the hair, very thick eyebrows, round glasses.
+1 big open smile, 2 holding back laughter with lips pressed and corners twitching up, 3 teeth clenched with the mouth stretched sideways, 4 corners turned down.
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character or any real person.
+
+## b2_3_au.webp  (2부 3단계 본문 · 02_muscle.html · 최종 1200×675 WebP)
+설명: 박사의 기쁨 두 장 — 입만 웃는 사진용 웃음과, 눈 아래가 밀려 올라간 진짜 웃음. 오른쪽 그림에만 눈가 주름이 있다
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). Haru, Sia and Moa are adults in their twenties; Yeongmi is a woman in her mid-thirties with smooth skin; the Professor is an adult man in his thirties; modest outfits exactly as described.
+Layout: 2 bust portraits side by side in one row, identical framing and lighting, thin light-gray borders.
+Character: the Professor (adult male scientist in his thirties, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, round glasses), wearing white lab coat over a black vest, white shirt and black tie Keep exactly: white streak in the front of the hair, very thick eyebrows, round glasses.
+Left: a posed smile, only the mouth smiles and the eyes stay round and unchanged. Right: a genuine smile, lower eyelids pushed up, eyes narrowed, small smile lines at the outer corners.
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character or any real person.
+
+## b2_4_fixed.webp  (2부 4단계 본문 · 02_muscle.html · 최종 600×900 WebP)
+설명: 박사의 무표정과 크게 놀란 얼굴을 반투명으로 겹친 그림 — 눈·코·귀·머리선은 겹치고, 눈썹·눈꺼풀·입·턱만 어긋나 있다
+
+Illustration, vertical 2:3.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). Haru, Sia and Moa are adults in their twenties; Yeongmi is a woman in her mid-thirties with smooth skin; the Professor is an adult man in his thirties; modest outfits exactly as described.
+Layout: one bust portrait (head and shoulders), straight front view.
+Character: the Professor (adult male scientist in his thirties, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, round glasses), wearing white lab coat over a black vest, white shirt and black tie Keep exactly: white streak in the front of the hair, very thick eyebrows, round glasses.
+Two versions of the same face overlaid with transparency: neutral and very surprised. Hairline, eyes, nose and ears line up exactly; only the eyebrows, eyelids, mouth and jaw differ.
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character or any real person.

@@ -1,0 +1,51 @@
+# 구조 먼저 그리기 연구실 10 · 얼굴 기본편 — 그림 요청 13_6부_실패_1
+첨부할 참고 그림: haru_anime_base.png, haru_sheet.png, doctor_sheet.png, sia_anime_base.png, sia_sheet.png
+한 대화에서 아래 그림을 차례로 하나씩 만들어 주세요. 그림마다 파일 이름을 지켜 주세요.
+
+## f1_cause.webp  (6부 ① 까닭 · 06_failure_lab.html · 최종 600×900 WebP)
+설명: 하루가 미간을 모으고 찡그린 얼굴 — 땀이나 부채 같은 더위의 단서가 없어 화난 얼굴처럼 보인다
+
+Illustration, vertical 2:3.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). Haru, Sia and Moa are adults in their twenties; Yeongmi is a woman in her mid-thirties with smooth skin; the Professor is an adult man in his thirties; modest outfits exactly as described.
+Layout: one bust portrait (head and shoulders), three-quarter view.
+Character: Haru (adult lab assistant in her twenties, pink hair with EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, big blue eyes), wearing lavender hoodie with white drawstrings under an open white lab coat. Haru squinting with a frown on a summer afternoon. No sweat, no fan, hands down.
+This is an intentionally flawed drawing for a teaching example.
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character or any real person.
+
+## f2_mouth.webp  (6부 ② 근육 묶음 · 06_failure_lab.html · 최종 600×900 WebP)
+설명: 하루가 입꼬리만 크게 올리고 눈은 동그랗게 뜬 채인 얼굴 — 눈가가 움직이지 않아 어색한 웃음
+
+Illustration, vertical 2:3.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). Haru, Sia and Moa are adults in their twenties; Yeongmi is a woman in her mid-thirties with smooth skin; the Professor is an adult man in his thirties; modest outfits exactly as described.
+Layout: one bust portrait (head and shoulders), three-quarter view.
+Character: Haru (adult lab assistant in her twenties, pink hair with EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, big blue eyes), wearing lavender hoodie with white drawstrings under an open white lab coat. Haru receiving a present: a big smiling mouth, but the eyes stay wide open and round, the lower eyelids do not move.
+This is an intentionally flawed drawing for a teaching example.
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character or any real person.
+
+## f3_fixed.webp  (6부 ③ 고정점 · 06_failure_lab.html · 최종 600×900 WebP)
+설명: 크게 놀란 박사 — 입을 벌린 만큼 얼굴 전체가 위아래로 늘어나 눈과 귀의 높이까지 달라졌다
+
+Illustration, vertical 2:3.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). Haru, Sia and Moa are adults in their twenties; Yeongmi is a woman in her mid-thirties with smooth skin; the Professor is an adult man in his thirties; modest outfits exactly as described.
+Layout: one bust portrait (head and shoulders), three-quarter view.
+Character: the Professor (adult male scientist in his thirties, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, round glasses), wearing white lab coat over a black vest, white shirt and black tie. The Professor very surprised; the whole face is stretched vertically so the eyes and ears are higher than usual and the head looks long.
+This is an intentionally flawed drawing for a teaching example.
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character or any real person.
+
+## f4_yaw.webp  (6부 ④ 구 · 06_failure_lab.html · 최종 600×900 WebP)
+설명: 비스듬히 돌린 시아 — 먼 쪽 눈이 정면처럼 크고 둥글며 코가 얼굴 가운데에 그대로 있다
+
+Illustration, vertical 2:3.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). Haru, Sia and Moa are adults in their twenties; Yeongmi is a woman in her mid-thirties with smooth skin; the Professor is an adult man in his thirties; modest outfits exactly as described.
+Layout: one bust portrait (head and shoulders), three-quarter view.
+Character: Sia (adult intern in her twenties, long jet-black hair, no hair accessories, gray eyes, small silver earrings), wearing charcoal long-sleeved dress with a gray bow at the collar. Sia with the head turned 30 degrees, but both eyes are drawn the same size as a front view and the nose stays in the middle of the face.
+This is an intentionally flawed drawing for a teaching example.
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character or any real person.

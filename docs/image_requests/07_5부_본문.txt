@@ -1,0 +1,51 @@
+# 구조 먼저 그리기 연구실 10 · 얼굴 기본편 — 그림 요청 07_5부_본문
+첨부할 참고 그림: moa_anime_base.png, moa_sheet.png, yeongmi_pixel_src.png, ref_yeongmi_base.webp(00번 결과)
+한 대화에서 아래 그림을 차례로 하나씩 만들어 주세요. 그림마다 파일 이름을 지켜 주세요.
+
+## b5_1_lines.webp  (5부 1단계 본문 · 05_deform.html · 최종 1200×675 WebP)
+설명: 모아의 얼굴 세 장 — 선이 많은 원래 그림, 긴 선부터 남겨 리본이 사라진 단순화, 중요한 선부터 남겨 리본과 머리띠가 남은 단순화
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). Haru, Sia and Moa are adults in their twenties; Yeongmi is a woman in her mid-thirties with smooth skin; the Professor is an adult man in his thirties; modest outfits exactly as described.
+Layout: 3 bust portraits side by side in one row, identical framing and lighting, thin light-gray borders.
+Character: Moa (adult intern in her twenties, long ash-beige hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse Keep her identity marks exactly: white frilled headband, white ribbon over her LEFT ear, ash-beige hair color.
+Panel 1: detailed drawing with many hair strands, double eyelids and neck lines. Panel 2: simplified, but the white ribbon is missing. Panel 3: simplified, the headband and the ribbon over her LEFT ear are kept.
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character or any real person.
+
+## b5_2_chibi.webp  (5부 2단계 본문 · 05_deform.html · 최종 1200×675 WebP)
+설명: 모아의 원래 모습과 3등신 꼬마 버전을 나란히 놓은 그림 — 꼬마 버전은 눈과 리본이 더 크고 목이 가늘다. 꼬마 버전은 연구실 책상 위 인형으로 그렸다
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). Haru, Sia and Moa are adults in their twenties; Yeongmi is a woman in her mid-thirties with smooth skin; the Professor is an adult man in his thirties; modest outfits exactly as described.
+Layout: Moa standing on the left; on the lab desk on the right, a small three-heads-tall doll of Moa (a toy figure).
+Character: Moa (adult intern in her twenties, long ash-beige hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse Keep her identity marks exactly: white frilled headband, white ribbon over her LEFT ear, ash-beige hair color.
+The doll exaggerates her large amber eyes and the white ribbon, with a thin neck.
+Bright laboratory desk, soft daylight.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character or any real person.
+
+## b5_3_order.webp  (5부 3단계 본문 · 05_deform.html · 최종 1200×675 WebP)
+설명: 모아 얼굴을 그리는 다섯 단계 — 원과 십자선, 윤곽, 눈·코·입, 머리 덩어리, 완성. 앞 단계의 분홍 밑그림 선이 다음 단계에 옅게 남아 있다(글자 없음)
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). Haru, Sia and Moa are adults in their twenties; Yeongmi is a woman in her mid-thirties with smooth skin; the Professor is an adult man in his thirties; modest outfits exactly as described.
+Layout: five drawing stages of the same face in a row: circle and cross lines, outline, eyes nose and mouth, hair mass, finished.
+Character: Moa (adult intern in her twenties, long ash-beige hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse Keep her identity marks exactly: white frilled headband, white ribbon over her LEFT ear, ash-beige hair color.
+Earlier pink construction lines remain faintly visible in later stages. No text.
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character or any real person.
+
+## b5_4_persona.webp  (5부 4단계 본문 · 05_deform.html · 최종 1200×675 WebP)
+설명: 유영미의 얼굴 세 장 — 눈과 입이 함께 웃는 얼굴, 입만 웃고 눈은 그대로인 얼굴, 눈꼬리가 올라가 차분하고 단단해 보이는 얼굴. 모두 30대 중반, 주름 없음
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). Haru, Sia and Moa are adults in their twenties; Yeongmi is a woman in her mid-thirties with smooth skin; the Professor is an adult man in his thirties; modest outfits exactly as described.
+Layout: 3 bust portraits side by side in one row, identical framing and lighting, thin light-gray borders.
+Character: Yeongmi (reviewer, woman in her mid-thirties with smooth skin and no wrinkles, dyed silver-gray side-parted bob, small gold earrings, calm intelligent eyes), wearing beige tailored jacket over a cream blouse and a deep burgundy scarf Keep exactly: silver-gray side-parted bob, burgundy scarf, mid-thirties smooth face.
+1 warm smile with smiling eyes, 2 smiling mouth but calm unsmiling eyes, 3 outer eye corners slightly raised, composed and firm. Mid-thirties, smooth skin in all three.
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character or any real person.

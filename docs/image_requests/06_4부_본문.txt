@@ -1,0 +1,51 @@
+# 구조 먼저 그리기 연구실 10 · 얼굴 기본편 — 그림 요청 06_4부_본문
+첨부할 참고 그림: yeongmi_pixel_src.png, ref_yeongmi_base.webp(00번 결과), ref_master_sheet.webp(00번 결과), doctor_sheet.png
+한 대화에서 아래 그림을 차례로 하나씩 만들어 주세요. 그림마다 파일 이름을 지켜 주세요.
+
+## b4_1_shape.webp  (4부 1단계 본문 · 04_shape_age.html · 최종 1200×675 WebP)
+설명: 유영미의 얼굴 세 장 — 같은 머리·옷에 윤곽만 타원·원·긴 네모로 바꾼 비교 그림. 가운데 타원이 원래 얼굴이다
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). Haru, Sia and Moa are adults in their twenties; Yeongmi is a woman in her mid-thirties with smooth skin; the Professor is an adult man in his thirties; modest outfits exactly as described.
+Layout: 3 bust portraits side by side in one row, identical framing and lighting, thin light-gray borders.
+Character: Yeongmi (reviewer, woman in her mid-thirties with smooth skin and no wrinkles, dyed silver-gray side-parted bob, small gold earrings, calm intelligent eyes), wearing beige tailored jacket over a cream blouse and a deep burgundy scarf Keep exactly: silver-gray side-parted bob, burgundy scarf, mid-thirties smooth face.
+Same hair and outfit; only the face outline changes: 1 rounded square jaw (rectangular face), 2 her original oval face, 3 round face. Same calm expression.
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character or any real person.
+
+## b4_2_special.webp  (4부 2단계 본문 · 04_shape_age.html · 최종 1200×675 WebP)
+설명: 사부님의 얼굴형 두 장 — 위가 넓고 턱이 좁은 역삼각형 얼굴과, 같은 사람을 턱이 넓은 아래가 넓은 꼴로 바꾼 얼굴. 인상이 날카로움과 묵직함으로 갈린다
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). Haru, Sia and Moa are adults in their twenties; Yeongmi is a woman in her mid-thirties with smooth skin; the Professor is an adult man in his thirties; modest outfits exactly as described.
+Layout: 2 bust portraits side by side in one row, identical framing and lighting, thin light-gray borders.
+Character: the Master (the Professor's old teacher, slender tall man about 75 years old, white hair combed straight back, short neat white beard, sharp kind eyes, half-moon reading glasses hanging on a cord at his chest, NOT worn; lean face, not round), wearing dark navy modern hanbok-style everyday jacket and trousers, holding a brush
+Left: his original face, wide temples narrowing to a small pointed chin (inverted triangle), sharp impression. Right: the same man redrawn with a wide heavy jaw and narrow temples, heavy impression.
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character or any real person.
+
+## b4_3_wrinkle.webp  (4부 3단계 본문 · 04_shape_age.html · 최종 1200×675 WebP)
+설명: 박사의 55세 얼굴(추정) 두 장 — 주름 다섯 곳을 수평 선으로만 그은 얼굴과, 같은 자리를 아래로 처지는 선과 그림자로 그린 얼굴
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). Haru, Sia and Moa are adults in their twenties; Yeongmi is a woman in her mid-thirties with smooth skin; the Professor is an adult man in his thirties; modest outfits exactly as described.
+Layout: 2 bust portraits side by side in one row, identical framing and lighting, thin light-gray borders.
+Character: the Professor (adult male scientist in his thirties, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, round glasses), wearing white lab coat over a black vest, white shirt and black tie. Estimated look at about 55. Keep exactly: white streak in the front of the hair, very thick eyebrows, round glasses.
+Left: five wrinkle places drawn only as straight horizontal lines, no sagging. Right: the same places drawn as soft sagging under the eyes and cheeks with shadows, few lines.
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character or any real person.
+
+## b4_4_age.webp  (4부 4단계 본문 · 04_shape_age.html · 최종 1200×675 WebP)
+설명: 박사의 나이 세 장과 사부님 — 35세 지금, 45세(10년 후 추정), 55세(20년 후 추정)의 박사와, 맨 오른쪽에 75세 사부님. 같은 골격이 나이에 따라 드러난다
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). Haru, Sia and Moa are adults in their twenties; Yeongmi is a woman in her mid-thirties with smooth skin; the Professor is an adult man in his thirties; modest outfits exactly as described.
+Layout: four bust portraits in a row, identical framing.
+Person 1: the Professor (adult male scientist in his thirties, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, round glasses), wearing white lab coat over a black vest, white shirt and black tie. Panels 1-3: now (35), estimated at 45, estimated at 55; the same bone structure becomes more visible. Keep exactly: white streak in the front of the hair, very thick eyebrows, round glasses.
+Person 2: the Master (the Professor's old teacher, slender tall man about 75 years old, white hair combed straight back, short neat white beard, sharp kind eyes, half-moon reading glasses hanging on a cord at his chest, NOT worn; lean face, not round), wearing dark navy modern hanbok-style everyday jacket and trousers, holding a brush. Panel 4.
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character or any real person.

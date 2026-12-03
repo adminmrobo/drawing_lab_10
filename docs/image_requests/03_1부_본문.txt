@@ -1,0 +1,51 @@
+# 구조 먼저 그리기 연구실 10 · 얼굴 기본편 — 그림 요청 03_1부_본문
+첨부할 참고 그림: haru_anime_base.png, haru_sheet.png
+한 대화에서 아래 그림을 차례로 하나씩 만들어 주세요. 그림마다 파일 이름을 지켜 주세요.
+
+## b1_1_cause.webp  (1부 1단계 본문 · 01_emotion.html · 최종 1200×675 WebP)
+설명: 하루의 찡그린 얼굴 두 장 — 왼쪽은 더워서(땀, 옷깃을 잡은 손, 부채), 오른쪽은 화가 나서(주먹, 앞으로 숙인 어깨). 얼굴 모양은 비슷하고 표정 밖의 단서가 다르다
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). Haru, Sia and Moa are adults in their twenties; Yeongmi is a woman in her mid-thirties with smooth skin; the Professor is an adult man in his thirties; modest outfits exactly as described.
+Layout: 2 bust portraits side by side in one row, identical framing and lighting, thin light-gray borders.
+Person 1: Haru (adult lab assistant in her twenties, pink hair with EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, big blue eyes), wearing lavender hoodie with white drawstrings under an open white lab coat. Left: squinting because of the summer heat, sweat on the forehead, fanning herself with one hand, collar pulled loose. Keep her identity marks exactly: TWO round buns on top, ONE navy streak in the center of the bangs, pink hair color.
+Person 2: Haru (adult lab assistant in her twenties, pink hair with EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, big blue eyes), wearing lavender hoodie with white drawstrings under an open white lab coat. Right: squinting in anger, fist clenched, shoulders leaning forward. Keep her identity marks exactly: TWO round buns on top, ONE navy streak in the center of the bangs, pink hair color.
+Both faces have a similar squint; only the cues outside the face differ.
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character or any real person.
+
+## b1_2_six.webp  (1부 2단계 본문 · 01_emotion.html · 최종 1200×675 WebP)
+설명: 하루의 기본 감정 여섯 가지 — 기쁨·분노·슬픔·놀람·공포·혐오를 같은 구도와 옷으로 나란히 그린 표정 시트
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). Haru, Sia and Moa are adults in their twenties; Yeongmi is a woman in her mid-thirties with smooth skin; the Professor is an adult man in his thirties; modest outfits exactly as described.
+Layout: expression sheet, 3 by 2 grid of bust portraits, identical framing and outfit.
+Character: Haru (adult lab assistant in her twenties, pink hair with EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, big blue eyes), wearing lavender hoodie with white drawstrings under an open white lab coat Keep her identity marks exactly: TWO round buns on top, ONE navy streak in the center of the bangs, pink hair color.
+Six expressions in order: joy, anger, sadness, surprise, fear, disgust. Fear has inner eyebrows pulled together and raised and the mouth stretched sideways; surprise has the whole eyebrows raised and a round open mouth.
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character or any real person.
+
+## b1_3_wheel.webp  (1부 3단계 본문 · 01_emotion.html · 최종 1200×675 WebP)
+설명: 하루의 표정이 원을 따라 여덟 방향으로 놓인 그림 — 가운데로 갈수록 표정이 세지고, 이웃한 두 표정 사이에 섞인 표정이 있다(글자 없음)
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). Haru, Sia and Moa are adults in their twenties; Yeongmi is a woman in her mid-thirties with smooth skin; the Professor is an adult man in his thirties; modest outfits exactly as described.
+Layout: eight small head portraits arranged on a circle, with smaller portraits between neighbors; faces near the center are more intense.
+Character: Haru (adult lab assistant in her twenties, pink hair with EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, big blue eyes), wearing lavender hoodie with white drawstrings under an open white lab coat Keep her identity marks exactly: TWO round buns on top, ONE navy streak in the center of the bangs, pink hair color.
+Expressions around the circle: joy, trust, fear, surprise, sadness, disgust, anger, anticipation. No text, no labels.
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character or any real person.
+
+## b1_4_parts.webp  (1부 4단계 본문 · 01_emotion.html · 최종 1200×675 WebP)
+설명: 하루의 분노 표정 세 장 — 앞머리로 눈썹을 덮은 그림, 마스크로 입을 덮은 그림, 다 보이는 그림. 눈썹이 덮인 그림에서 감정이 가장 흐리다
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). Haru, Sia and Moa are adults in their twenties; Yeongmi is a woman in her mid-thirties with smooth skin; the Professor is an adult man in his thirties; modest outfits exactly as described.
+Layout: 3 bust portraits side by side in one row, identical framing and lighting, thin light-gray borders.
+Character: Haru (adult lab assistant in her twenties, pink hair with EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, big blue eyes), wearing lavender hoodie with white drawstrings under an open white lab coat. Angry face in all three. Panel 1: thick bangs completely cover the eyebrows. Panel 2: a white face mask covers the mouth. Panel 3: everything visible. Keep her identity marks exactly: TWO round buns on top, ONE navy streak in the center of the bangs, pink hair color.
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character or any real person.

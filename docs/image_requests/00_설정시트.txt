@@ -1,0 +1,36 @@
+# 구조 먼저 그리기 연구실 10 · 얼굴 기본편 — 그림 요청 00_설정시트
+첨부할 참고 그림: yeongmi_pixel_src.png
+한 대화에서 아래 그림을 차례로 하나씩 만들어 주세요. 그림마다 파일 이름을 지켜 주세요. 00번(설정 시트)을 가장 먼저 만들어 주세요. 이후 요청에 결과를 첨부합니다.
+
+## ref_teacher_sheet.webp  (설정 시트 · index.html · 최종 1200×675 WebP)
+설명: 작화 선생님 설정 시트 — 앞·옆·뒤 전신과 표정 네 가지(무표정·미소·설명하는 얼굴·놀람)
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). Haru, Sia and Moa are adults in their twenties; Yeongmi is a woman in her mid-thirties with smooth skin; the Professor is an adult man in his thirties; modest outfits exactly as described.
+Layout: character model sheet: front, side and back full-body views on the left, four head shots on the right (neutral, smile, explaining, surprised).
+Character: the Drawing Teacher (adult woman in her late thirties, slim build, dark navy straight bob haircut, a yellow pencil tucked behind her right ear, no glasses), wearing gray work shirt with rolled-up sleeves, holding a croquis sketchbook
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character or any real person.
+
+## ref_master_sheet.webp  (설정 시트 · index.html · 최종 1200×675 WebP)
+설명: 사부님 설정 시트 — 앞·옆·뒤 전신과 표정 네 가지(무표정·흐뭇한 미소·엄한 얼굴·웃음). 마른 체형, 돋보기는 목에 건 줄에
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). Haru, Sia and Moa are adults in their twenties; Yeongmi is a woman in her mid-thirties with smooth skin; the Professor is an adult man in his thirties; modest outfits exactly as described.
+Layout: character model sheet: front, side and back full-body views on the left, four head shots on the right (neutral, proud gentle smile, stern, laughing).
+Character: the Master (the Professor's old teacher, slender tall man about 75 years old, white hair combed straight back, short neat white beard, sharp kind eyes, half-moon reading glasses hanging on a cord at his chest, NOT worn; lean face, not round), wearing dark navy modern hanbok-style everyday jacket and trousers, holding a brush
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character or any real person.
+
+## ref_yeongmi_base.webp  (설정 시트 · index.html · 최종 600×900 WebP)
+설명: 유영미 애니풍 기준 전신 — 첨부한 픽셀 얼굴과 같은 머리·목도리·재킷, 30대 중반의 주름 없는 얼굴
+
+Illustration, vertical 2:3.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). Haru, Sia and Moa are adults in their twenties; Yeongmi is a woman in her mid-thirties with smooth skin; the Professor is an adult man in his thirties; modest outfits exactly as described.
+Layout: one full-body standing pose, front view, arms relaxed, holding a document folder.
+Character: Yeongmi (reviewer, woman in her mid-thirties with smooth skin and no wrinkles, dyed silver-gray side-parted bob, small gold earrings, calm intelligent eyes), wearing beige tailored jacket over a cream blouse and a deep burgundy scarf Keep exactly: silver-gray side-parted bob, burgundy scarf, mid-thirties smooth face.
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character or any real person.

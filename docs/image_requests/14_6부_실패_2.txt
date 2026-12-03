@@ -1,0 +1,51 @@
+# 구조 먼저 그리기 연구실 10 · 얼굴 기본편 — 그림 요청 14_6부_실패_2
+첨부할 참고 그림: sia_anime_base.png, sia_sheet.png, yeongmi_pixel_src.png, ref_yeongmi_base.webp(00번 결과), moa_anime_base.png, moa_sheet.png, ref_master_sheet.webp(00번 결과)
+한 대화에서 아래 그림을 차례로 하나씩 만들어 주세요. 그림마다 파일 이름을 지켜 주세요.
+
+## f5_ear.webp  (6부 ⑤ 귀 높이 · 06_failure_lab.html · 최종 600×900 WebP)
+설명: 아래에서 올려다본 시아 — 턱 아래는 보이지만 귀가 눈보다 위에 붙어 있어 각도가 어색하다
+
+Illustration, vertical 2:3.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). Haru, Sia and Moa are adults in their twenties; Yeongmi is a woman in her mid-thirties with smooth skin; the Professor is an adult man in his thirties; modest outfits exactly as described.
+Layout: one bust portrait (head and shoulders), three-quarter view.
+Character: Sia (adult intern in her twenties, long jet-black hair, no hair accessories, gray eyes, small silver earrings), wearing charcoal long-sleeved dress with a gray bow at the collar. Sia seen from below with the underside of the jaw visible, but the ears are placed higher than the eyes.
+This is an intentionally flawed drawing for a teaching example.
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character or any real person.
+
+## f6_age.webp  (6부 ⑥ 나이 · 06_failure_lab.html · 최종 600×900 WebP)
+설명: 원고를 읽는 유영미 — 팔자주름과 눈 밑 처짐이 들어가 설정보다 열 살 이상 많아 보인다
+
+Illustration, vertical 2:3.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). Haru, Sia and Moa are adults in their twenties; Yeongmi is a woman in her mid-thirties with smooth skin; the Professor is an adult man in his thirties; modest outfits exactly as described.
+Layout: one bust portrait (head and shoulders), three-quarter view.
+Character: Yeongmi (reviewer, woman in her mid-thirties with smooth skin and no wrinkles, dyed silver-gray side-parted bob, small gold earrings, calm intelligent eyes), wearing beige tailored jacket over a cream blouse and a deep burgundy scarf. Yeongmi reading a manuscript, drawn with deep nasolabial folds and under-eye bags so she looks much older than her mid-thirties.
+This is an intentionally flawed drawing for a teaching example.
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character or any real person.
+
+## f7_ribbon.webp  (6부 ⑦ 표지 · 06_failure_lab.html · 최종 1200×675 WebP)
+설명: 책상 위 모아의 꼬마 인형 — 선을 줄이면서 왼쪽 리본이 사라져 누구인지 알아보기 어렵다
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). Haru, Sia and Moa are adults in their twenties; Yeongmi is a woman in her mid-thirties with smooth skin; the Professor is an adult man in his thirties; modest outfits exactly as described.
+Layout: close-up on a lab desk.
+Character: Moa (adult intern in her twenties, long ash-beige hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse. A small three-heads-tall doll of Moa on a desk, simplified with very few lines; the ribbon is missing.
+This is an intentionally flawed drawing for a teaching example.
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character or any real person.
+
+## f8_persona.webp  (6부 ⑧ 성격 · 06_failure_lab.html · 최종 600×900 WebP)
+설명: 제자를 칭찬하는 사부님 — 입은 웃지만 눈꼬리가 날카롭게 올라가고 눈이 웃지 않아 차갑게 보인다
+
+Illustration, vertical 2:3.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). Haru, Sia and Moa are adults in their twenties; Yeongmi is a woman in her mid-thirties with smooth skin; the Professor is an adult man in his thirties; modest outfits exactly as described.
+Layout: one bust portrait (head and shoulders), three-quarter view.
+Character: the Master (the Professor's old teacher, slender tall man about 75 years old, white hair combed straight back, short neat white beard, sharp kind eyes, half-moon reading glasses hanging on a cord at his chest, NOT worn; lean face, not round), wearing dark navy modern hanbok-style everyday jacket and trousers, holding a brush. The Master praising his student: the mouth smiles but the outer eye corners are sharply raised and the eyes do not smile.
+This is an intentionally flawed drawing for a teaching example.
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character or any real person.

@@ -1,0 +1,51 @@
+# 구조 먼저 그리기 연구실 10 · 얼굴 기본편 — 그림 요청 05_3부_본문
+첨부할 참고 그림: sia_anime_base.png, sia_sheet.png, ref_teacher_sheet.webp(00번 결과)
+한 대화에서 아래 그림을 차례로 하나씩 만들어 주세요. 그림마다 파일 이름을 지켜 주세요.
+
+## b3_1_front.webp  (3부 1단계 본문 · 03_atari.html · 최종 600×900 WebP)
+설명: 시아의 정면 얼굴 밑그림 — 원과 십자선, 눈 선이 정수리와 턱끝의 한가운데, 코 아래와 턱 사이를 셋으로 나눈 보조선이 분홍 점선으로 그려져 있다(글자 없음)
+
+Illustration, vertical 2:3.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). Haru, Sia and Moa are adults in their twenties; Yeongmi is a woman in her mid-thirties with smooth skin; the Professor is an adult man in his thirties; modest outfits exactly as described.
+Layout: one bust portrait (head and shoulders), straight front view.
+Character: Sia (adult intern in her twenties, long jet-black hair, no hair accessories, gray eyes, small silver earrings), wearing charcoal long-sleeved dress with a gray bow at the collar Keep her identity marks exactly: jet-black hair color, no hair accessories.
+Drawn over light pink construction lines: a circle, a vertical center line, the eye line at the vertical middle between crown and chin, and the space from nose bottom to chin divided in three. Line art with light tones.
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character or any real person.
+
+## b3_2_yaw.webp  (3부 2단계 본문 · 03_atari.html · 최종 1200×675 WebP)
+설명: 시아의 30° 비스듬한 얼굴 밑그림과 완성 — 구 위에 휘어진 중심선과 눈 선, 먼 쪽 눈이 좁게 그려져 있다
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). Haru, Sia and Moa are adults in their twenties; Yeongmi is a woman in her mid-thirties with smooth skin; the Professor is an adult man in his thirties; modest outfits exactly as described.
+Layout: 2 bust portraits side by side in one row, identical framing and lighting, thin light-gray borders.
+Character: Sia (adult intern in her twenties, long jet-black hair, no hair accessories, gray eyes, small silver earrings), wearing charcoal long-sleeved dress with a gray bow at the collar Keep her identity marks exactly: jet-black hair color, no hair accessories.
+Left: construction sketch, a sphere with the center line and eye line wrapping around it, head turned 30 degrees. Right: finished face at the same angle; the far eye is narrower.
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character or any real person.
+
+## b3_3_pitch.webp  (3부 3단계 본문 · 03_atari.html · 최종 1200×675 WebP)
+설명: 시아의 얼굴 두 장 — 왼쪽은 위에서 내려다본 얼굴(정수리와 가르마가 보이고 귀가 눈보다 높다), 오른쪽은 아래에서 올려다본 얼굴(턱 아래가 보이고 귀가 눈보다 낮다)
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). Haru, Sia and Moa are adults in their twenties; Yeongmi is a woman in her mid-thirties with smooth skin; the Professor is an adult man in his thirties; modest outfits exactly as described.
+Layout: 2 bust portraits side by side in one row, identical framing and lighting, thin light-gray borders.
+Character: Sia (adult intern in her twenties, long jet-black hair, no hair accessories, gray eyes, small silver earrings), wearing charcoal long-sleeved dress with a gray bow at the collar Keep her identity marks exactly: jet-black hair color, no hair accessories.
+Left: seen from above, crown and parting visible, ears higher than the eyes. Right: seen slightly from below, underside of the jaw visible, ears lower than the eyes. Modest framing, head and shoulders only.
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character or any real person.
+
+## b3_4_side.webp  (3부 4단계 본문 · 03_atari.html · 최종 1200×675 WebP)
+설명: 작화 선생님의 옆얼굴과 뒷모습 — 옆얼굴에는 코끝과 턱끝을 잇는 선, 뒷모습에는 목의 중심선과 어깨 근육의 마름모가 연한 선으로 표시되어 있다
+
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading, natural adult proportions.
+Match the attached reference images exactly (face shape, hair color, accessories). Haru, Sia and Moa are adults in their twenties; Yeongmi is a woman in her mid-thirties with smooth skin; the Professor is an adult man in his thirties; modest outfits exactly as described.
+Layout: 2 bust portraits side by side in one row, identical framing and lighting, thin light-gray borders.
+Character: the Drawing Teacher (adult woman in her late thirties, slim build, dark navy straight bob haircut, a yellow pencil tucked behind her right ear, no glasses), wearing gray work shirt with rolled-up sleeves, holding a croquis sketchbook
+Left: side profile with a light pink line from nose tip to chin tip. Right: seen from behind, looking slightly over the left shoulder, light pink lines on the neck center line and the diamond-shaped shoulder muscles.
+Plain off-white studio background, soft even front light.
+No text, no letters, no numbers, no logos, no watermark, no speech bubbles, no revealing clothing, not childlike, adult proportions, no school uniform, not resembling any famous anime character or any real person.

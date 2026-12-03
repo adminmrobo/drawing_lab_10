@@ -1,0 +1,73 @@
+# 구조 먼저 그리기 연구실 10 · 얼굴 기본편 — 그림 요청 02_표지_2
+첨부할 참고 그림: ref_master_sheet.webp(00번 결과), doctor_sheet.png, yeongmi_pixel_src.png, ref_yeongmi_base.webp(00번 결과), jupanbot_ref_genspark_v0.png, ref_teacher_sheet.webp(00번 결과), pixel_style_ref_prev_cover.png, moa_anime_base.png, moa_sheet.png, fruitfly_sprites_6.png, haru_anime_base.png, haru_sheet.png
+한 대화에서 아래 그림을 차례로 하나씩 만들어 주세요. 그림마다 파일 이름을 지켜 주세요.
+
+## cover_04.webp  (4부 표지 · 04_shape_age.html · 최종 1600×900 WebP)
+설명: 연구실 응접실 · 차를 마시는 사부님과 박사, 서류를 든 유영미, 얼굴형 카드를 늘어놓은 주판봇 — 픽셀풍 표지
+
+Website top cover illustration, wide 16:9.
+Art style (required, always): 16-bit RPG style pixel art with clearly visible square pixels, limited palette, bold dark outline, 2–3 tone shading, small highlights; no smooth gradients, no painterly, vector, watercolor or 3D look.
+Match the characters' proportions and colors of the attached reference images exactly, drawn in this same pixel-art style.
+Bright daytime laboratory mood, soft natural sunlight through large windows, clean white walls, light lavender, mint and pink accents.
+Scene: a cozy reception corner in the laboratory: the Master and the Professor drink tea; Yeongmi reviews documents; AbaBot lays out blank face-shape cards on the table; the teacher sketches
+Characters:
+  the Master (the Professor's old teacher, slender tall man about 75 years old, white hair combed straight back, short neat white beard, sharp kind eyes, half-moon reading glasses hanging on a cord at his chest, NOT worn; lean face, not round), wearing dark navy modern hanbok-style everyday jacket and trousers, holding a brush;
+  the Professor (adult male scientist in his thirties, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, round glasses), wearing white lab coat over a black vest, white shirt and black tie Keep exactly: white streak in the front of the hair, very thick eyebrows, round glasses.;
+  Yeongmi (reviewer, woman in her mid-thirties with smooth skin and no wrinkles, dyed silver-gray side-parted bob, small gold earrings, calm intelligent eyes), wearing beige tailored jacket over a cream blouse and a deep burgundy scarf Keep exactly: silver-gray side-parted bob, burgundy scarf, mid-thirties smooth face.;
+  AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, small tank treads);
+  the Drawing Teacher (adult woman in her late thirties, slim build, dark navy straight bob haircut, a yellow pencil tucked behind her right ear, no glasses), wearing gray work shirt with rolled-up sleeves, holding a croquis sketchbook.
+Composition: every face and hand inside the central safe area (12% margin left and right, 10% top, 18% bottom); bottom-left corner plain and bright.
+Mood: warm, respectful
+No text, no letters, no numbers, no logos, no weapons, no alcohol, no blood, no real brands.
+
+## cover_05.webp  (5부 표지 · 05_deform.html · 최종 1600×900 WebP)
+설명: 연구실 화실 · 꼬마 캐릭터 인형을 든 모아, 펜을 든 작화 선생님, 확대경을 든 주판봇 — 픽셀풍 표지
+
+Website top cover illustration, wide 16:9.
+Art style (required, always): 16-bit RPG style pixel art with clearly visible square pixels, limited palette, bold dark outline, 2–3 tone shading, small highlights; no smooth gradients, no painterly, vector, watercolor or 3D look.
+Match the characters' proportions and colors of the attached reference images exactly, drawn in this same pixel-art style.
+Bright daytime laboratory mood, soft natural sunlight through large windows, clean white walls, light lavender, mint and pink accents.
+Scene: Moa holds a small super-deformed doll of herself (a toy figure on her palm) in front of a big drawing board; the teacher draws; AbaBot inspects with a magnifying glass; Yeongmi watches
+Characters:
+  Moa (adult intern in her twenties, long ash-beige hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing camel knit cardigan over a white blouse Keep her identity marks exactly: white frilled headband, white ribbon over her LEFT ear, ash-beige hair color.;
+  the Drawing Teacher (adult woman in her late thirties, slim build, dark navy straight bob haircut, a yellow pencil tucked behind her right ear, no glasses), wearing gray work shirt with rolled-up sleeves, holding a croquis sketchbook;
+  AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, small tank treads);
+  the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, tiny white lab coat, translucent wings);
+  Yeongmi (reviewer, woman in her mid-thirties with smooth skin and no wrinkles, dyed silver-gray side-parted bob, small gold earrings, calm intelligent eyes), wearing beige tailored jacket over a cream blouse and a deep burgundy scarf Keep exactly: silver-gray side-parted bob, burgundy scarf, mid-thirties smooth face..
+Composition: every face and hand inside the central safe area (12% margin left and right, 10% top, 18% bottom); bottom-left corner plain and bright.
+Mood: cute, lively
+No text, no letters, no numbers, no logos, no weapons, no alcohol, no blood, no real brands.
+
+## cover_06.webp  (6부 표지 · 06_failure_lab.html · 최종 1600×900 WebP)
+설명: 연구실 검수실 · 실패한 얼굴 그림 여덟 장 앞에서 확대경을 든 초파리와 작화 선생님·주판봇 — 픽셀풍 표지
+
+Website top cover illustration, wide 16:9.
+Art style (required, always): 16-bit RPG style pixel art with clearly visible square pixels, limited palette, bold dark outline, 2–3 tone shading, small highlights; no smooth gradients, no painterly, vector, watercolor or 3D look.
+Match the characters' proportions and colors of the attached reference images exactly, drawn in this same pixel-art style.
+Bright daytime laboratory mood, soft natural sunlight through large windows, clean white walls, light lavender, mint and pink accents.
+Scene: a wall with eight pinned blank drawings (no readable content), some circled in red; the fruit fly inspects with a magnifying glass; the teacher and AbaBot look together
+Characters:
+  the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, tiny white lab coat, translucent wings);
+  the Drawing Teacher (adult woman in her late thirties, slim build, dark navy straight bob haircut, a yellow pencil tucked behind her right ear, no glasses), wearing gray work shirt with rolled-up sleeves, holding a croquis sketchbook;
+  AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, small tank treads);
+  the Professor (adult male scientist in his thirties, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, round glasses), wearing white lab coat over a black vest, white shirt and black tie Keep exactly: white streak in the front of the hair, very thick eyebrows, round glasses..
+Composition: every face and hand inside the central safe area (12% margin left and right, 10% top, 18% bottom); bottom-left corner plain and bright.
+Mood: funny, problem solving
+No text, no letters, no numbers, no logos, no weapons, no alcohol, no blood, no real brands.
+
+## cover_07.webp  (7부 표지 · practice/index.html · 최종 1600×900 WebP)
+설명: 연구실 연습장 · 슬라이더 조작판 앞의 하루와 박사, 응원하는 초파리 — 픽셀풍 표지
+
+Website top cover illustration, wide 16:9.
+Art style (required, always): 16-bit RPG style pixel art with clearly visible square pixels, limited palette, bold dark outline, 2–3 tone shading, small highlights; no smooth gradients, no painterly, vector, watercolor or 3D look.
+Match the characters' proportions and colors of the attached reference images exactly, drawn in this same pixel-art style.
+Bright daytime laboratory mood, soft natural sunlight through large windows, clean white walls, light lavender, mint and pink accents.
+Scene: a practice desk with sliders and a mirror; Haru and the Professor test expressions together; the Master watches with a smile; the fruit fly cheers
+Characters:
+  Haru (adult lab assistant in her twenties, pink hair with EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, big blue eyes), wearing lavender hoodie with white drawstrings under an open white lab coat Keep her identity marks exactly: TWO round buns on top, ONE navy streak in the center of the bangs, pink hair color.;
+  the Professor (adult male scientist in his thirties, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, round glasses), wearing white lab coat over a black vest, white shirt and black tie Keep exactly: white streak in the front of the hair, very thick eyebrows, round glasses.;
+  the Master (the Professor's old teacher, slender tall man about 75 years old, white hair combed straight back, short neat white beard, sharp kind eyes, half-moon reading glasses hanging on a cord at his chest, NOT worn; lean face, not round), wearing dark navy modern hanbok-style everyday jacket and trousers, holding a brush;
+  the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, tiny white lab coat, translucent wings).
+Composition: every face and hand inside the central safe area (12% margin left and right, 10% top, 18% bottom); bottom-left corner plain and bright.
+Mood: hands-on, encouraging
+No text, no letters, no numbers, no logos, no weapons, no alcohol, no blood, no real brands.
