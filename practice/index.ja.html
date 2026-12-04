@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><!-- i18n:switcher --><style data-i18n-sw>.i18n-pick{display:inline-flex;align-items:center;gap:4px;margin:0 8px;font:inherit;font-size:13px;white-space:nowrap}.i18n-pick select{font:inherit;font-size:13px;padding:3px 6px;border-radius:8px;border:1px solid var(--rule,rgba(128,128,128,.5));background:var(--panel,Canvas);color:var(--text,CanvasText)}.i18n-pick.float{position:fixed;top:calc(8px + env(safe-area-inset-top,0px));right:max(8px,env(safe-area-inset-right,0px));z-index:9998}#i18nBanner{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:max(14px,env(safe-area-inset-bottom,0px));z-index:9999;font:14px/1.3 var(--font,system-ui,sans-serif)}#i18nBanner>button{border-radius:999px;padding:9px 14px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);color:var(--text,#eceaf3);box-shadow:0 4px 14px rgba(0,0,0,.35);cursor:pointer;font:inherit}#i18nBanner ul{position:absolute;right:0;bottom:calc(100% + 8px);margin:0;padding:6px;list-style:none;min-width:150px;border-radius:12px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);box-shadow:0 8px 24px rgba(0,0,0,.4)}#i18nBanner ul[hidden]{display:none}#i18nBanner a{display:block;padding:7px 10px;border-radius:8px;color:var(--text,#eceaf3);text-decoration:none}#i18nBanner a:hover,#i18nBanner a:focus-visible{background:var(--panel2,#25283a)}#i18nBanner a[aria-current]{color:var(--amber,#f1b646);font-weight:700}@media print{#i18nBanner,.i18n-pick{display:none!important}}</style><script data-i18n-skip>(function(){var C={"langs": [["ko", "한국어"], ["en", "English"], ["zh", "中文"], ["ja", "日本語"], ["uz", "Oʻzbekcha"], ["ru", "Русский"], ["vi", "Tiếng Việt"]], "urls": {"ko": "index.html", "en": "index.en.html", "zh": "index.zh.html", "ja": "index.ja.html", "uz": "index.uz.html", "ru": "index.ru.html", "vi": "index.vi.html"}, "cur": "ja", "auto": true, "key": "drawing_lab_lang", "hosts": [["#langSw", "append"], ["nav.top .brand", "after"], ["nav .in", "append"], ["nav", "append"]], "banner": true, "select": true},cur=C.cur,ok={},de=document.documentElement;C.langs.forEach(function(l){ok[l[0]]=1});
+function U(l){return C.urls[l]}
+function save(l){try{localStorage.setItem(C.key,l)}catch(e){}}
+function saved(){try{return localStorage.getItem(C.key)}catch(e){return null}}
+function go(l){location.replace(U(l)+'?lang='+l+location.hash)}
+var shown=function(){de.style.visibility=''};
+function tryGo(l){if(location.protocol==='file:'){go(l);return}
+ de.style.visibility='hidden';var t=setTimeout(shown,2500);
+ try{fetch(U(l),{method:'HEAD',cache:'no-store'}).then(function(r){if(r.ok)go(l);else{clearTimeout(t);shown()}},function(){clearTimeout(t);shown()})}catch(e){clearTimeout(t);shown()}}
+var q=null;try{q=new URLSearchParams(location.search).get('lang')}catch(e){}
+if(q&&ok[q]){save(q);if(q!==cur){tryGo(q);}}
+else if(cur==='ko'&&C.auto){var s=saved(),to=null;
+ if(s&&ok[s]){if(s!=='ko')to=s;}
+ else if(location.protocol!=='file:'){var same=false;try{same=!!document.referrer&&new URL(document.referrer).origin===location.origin}catch(e){}
+  if(!same){var nav=(navigator.languages||[navigator.language||'']).map(function(x){return String(x).slice(0,2).toLowerCase()});
+   for(var i=0;i<nav.length;i++){if(nav[i]==='ko')break;if(ok[nav[i]]){to=nav[i];break;}}}}
+ if(to)tryGo(to);}
+function pick(l){save(l);location.href=U(l)+'?lang='+l+location.hash;}
+function name(l){for(var i=0;i<C.langs.length;i++)if(C.langs[i][0]===l)return C.langs[i][1];return l}
+function mount(){if(document.getElementById('i18nSel'))return;
+ if(C.select){var w=document.createElement('span');w.className='i18n-pick';w.innerHTML='<span aria-hidden="true">🌐</span>';
+  var s=document.createElement('select');s.id='i18nSel';s.setAttribute('aria-label','Language');
+  C.langs.forEach(function(l){var o=document.createElement('option');o.value=l[0];o.textContent=l[1];if(l[0]===cur)o.selected=true;s.appendChild(o);});
+  s.addEventListener('change',function(){pick(s.value)});w.appendChild(s);var put=false;
+  for(var i=0;i<C.hosts.length&&!put;i++){var h=document.querySelector(C.hosts[i][0]);if(!h)continue;var m=C.hosts[i][1];
+   if(m==='after')h.insertAdjacentElement('afterend',w);else if(m==='before')h.insertAdjacentElement('beforebegin',w);else h.appendChild(w);put=true;}
+  if(!put){w.classList.add('float');document.body.appendChild(w);}}
+ if(C.banner&&!document.getElementById('i18nBanner')){var b=document.createElement('div');b.id='i18nBanner';
+  var bt=document.createElement('button');bt.type='button';bt.setAttribute('aria-haspopup','true');bt.setAttribute('aria-expanded','false');bt.textContent='🌐 '+name(cur);
+  var ul=document.createElement('ul');ul.hidden=true;ul.setAttribute('role','menu');
+  C.langs.forEach(function(l){var li=document.createElement('li'),a=document.createElement('a');a.href=U(l[0])+'?lang='+l[0];a.textContent=l[1];a.lang=l[0];a.setAttribute('role','menuitem');
+   if(l[0]===cur)a.setAttribute('aria-current','true');a.addEventListener('click',function(e){e.preventDefault();pick(l[0])});li.appendChild(a);ul.appendChild(li);});
+  function close(){ul.hidden=true;bt.setAttribute('aria-expanded','false')}
+  bt.addEventListener('click',function(e){e.stopPropagation();ul.hidden=!ul.hidden;bt.setAttribute('aria-expanded',String(!ul.hidden))});
+  document.addEventListener('click',function(e){if(!b.contains(e.target))close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){close();bt.focus&&!ul.hidden&&bt.focus()}});
+  b.appendChild(ul);b.appendChild(bt);document.body.appendChild(b);}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();})();</script><!-- /i18n:switcher -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>構造から先に描く研究室 10 · 顔の基本編 7部 — 実戦練習場</title>
+<meta name="description" content="感情チューナー(表情の数字で感情を合わせる)、筋肉ひっぱり(口角を目標の位置へ)、アタリ作業台(角度に合う中心線と耳の高さ)、年齢てんびん(たるみ・しわ・骨で年齢を合わせる)の4か所で、1〜6部をまとめて練習します。">
+<meta property="og:type" content="article"><meta property="og:title" content="構造から先に描く研究室 10 · 顔の基本編 7部 — 実戦練習場"><meta property="og:description" content="感情チューナー(表情の数字で感情を合わせる)、筋肉ひっぱり(口角を目標の位置へ)、アタリ作業台(角度に合う中心線と耳の高さ)、年齢てんびん(たるみ・しわ・骨で年齢を合わせる)の4か所で、1〜6部をまとめて練習します。">
+<meta property="og:image" content="https://adminmrobo.github.io/drawing_lab_10/assets/og/og_07.jpg"><meta property="og:url" content="https://adminmrobo.github.io/drawing_lab_10/practice/index.html"><meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Ahn Sangsun">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/lab.css">
+<link rel="alternate" hreflang="ko" href="index.html"><link rel="alternate" hreflang="en" href="index.en.html"><link rel="alternate" hreflang="zh-CN" href="index.zh.html"><link rel="alternate" hreflang="ja" href="index.ja.html"><link rel="alternate" hreflang="uz" href="index.uz.html"><link rel="alternate" hreflang="ru" href="index.ru.html"><link rel="alternate" hreflang="vi" href="index.vi.html"><link rel="alternate" hreflang="x-default" href="index.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"Noto Sans JP",system-ui,sans-serif}</style><style data-i18n-cjk>*{word-break:normal!important;line-break:strict}h1,h2,h3{word-break:auto-phrase!important}</style>
+<style>details.abbr dl{grid-template-columns:minmax(0,max-content) minmax(0,1fr)}details.abbr dt,details.abbr dd{min-width:0;overflow-wrap:anywhere}@media(max-width:560px){details.abbr dl{grid-template-columns:1fr}}select{max-width:100%;min-width:0;text-overflow:ellipsis}label:has(select){min-width:0;max-width:100%}</style></head>
+<body data-root="../">
+<div id="prog"></div>
+<nav class="top"><div class="row"><a class="logo" href="../index.html">構造から先に描く <i>· 顔の基本編</i></a><div class="links"><a href="#emo">感情チューナー</a><a href="#pull">筋肉ひっぱり</a><a href="#atari">アタリ作業台</a><a href="#age">年齢てんびん</a><a href="#wrap">しめくくり</a></div></div></nav>
+<div class="cover"><div class="frame" data-img="cover_07"><img class="art" src="../assets/img/cover_07.webp" alt="研究室の練習場 · スライダーの操作盤の前のハルと博士、見守る師匠、応援するショウジョウバエ" width="1600" height="900" fetchpriority="high" decoding="async"></div></div>
+<header class="hero"><div class="wrap"><span class="kicker">7部 · 最後の章</span><h1>実戦練習場</h1>
+<p class="lead">4か所の作業台を自分で動かします。<span style="color:var(--green)">緑の操作盤</span>は与えられた環境(目標の感情・目標の口角・角度・人物)、<span style="color:var(--blue)">青の操作盤</span>は自分の決定です。ミッションは自分で操作してはじめて判定されます。</p>
+<p class="byline">文 · Ahn Sangsun (株式会社M-Robo 代表) · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">著者紹介</a> · 2026-12-04 · v1.1</p></div></header>
+<section id="practice"><div class="wrap">
+<div class="tabs" role="tablist"><button type="button" data-t="emo">感情チューナー</button><button type="button" data-t="pull">筋肉ひっぱり</button><button type="button" data-t="atari">アタリ作業台</button><button type="button" data-t="age">年齢てんびん</button></div>
+<div class="scene" id="emo"><h2>感情チューナー — 表情の数字で感情を合わせる</h2><div class="box"><b>状況</b> — 目標の感情が与えられます。ハルの表情の数字4つを動かして、目標の見本までの距離が0.25以下で、かついちばん近い感情が目標になるようにしましょう。最初の顔は無表情です。</div>
+<div class="panel"><div class="ph"><b>操作盤</b><small>緑 = 与えられた環境 · 青 = 自分の決定</small></div>
+<div class="ctrl ctl-env"><label>目標の感情 <select name="target"><option value="joy" selected>喜び</option><option value="anger">怒り</option><option value="sad">悲しみ</option><option value="surprise">驚き</option><option value="fear">恐れ</option><option value="disgust">嫌悪</option></select></label></div><div class="ctrl ctl-me"><label>目の開き（閉じる 0 〜 大きく 1） <input type="range" name="eye" min="0" max="1" step="0.05" value="0.6"></label><label>眉の内側（下げる −1 〜 上げる 1） <input type="range" name="brow" min="-1" max="1" step="0.05" value="0"></label><label>口角（下がる −1 〜 上がる 1） <input type="range" name="corner" min="-1" max="1" step="0.05" value="0"></label><label>口の開き（0 〜 1） <input type="range" name="open" min="0" max="1" step="0.05" value="0"></label></div>
+<div class="board" aria-live="polite"></div>
+<div class="pair"><div class="g1"></div><div class="g2"></div></div>
+<div class="talk"></div>
+<h4>ミッション</h4><ol class="missions"><li>喜びを合わせる</li><li>恐れを合わせる — 驚きと混同しないように</li><li>6つの感情をすべて1回ずつ合わせる</li></ol></div>
+<p class="muted">学んだところを見直す：<a href="../01_emotion.html#s2">1部2段階 表情ベクトル</a> · <a href="../01_emotion.html#s4">1部4段階 眉</a></p></div>
+<div class="scene" id="pull"><h2>筋肉ひっぱり — 口角を目標の位置へ</h2><div class="box"><b>状況</b> — 目標の口の形が与えられます。3つの筋肉の強さを決めて、足し合わせた矢印が目標(緑の円)まで0.1以内に入るようにしましょう。</div>
+<div class="panel"><div class="ph"><b>操作盤</b><small>緑 = 与えられた環境 · 青 = 自分の決定</small></div>
+<div class="ctrl ctl-env"><label>目標の口の形 <select name="target"><option value="smile">満面の笑み</option><option value="hold" selected>笑いをこらえる</option><option value="wide">歯を食いしばった横引き</option><option value="down">下がった口</option></select></label></div><div class="ctrl ctl-me"><label>大頬骨筋（上外側） <input type="range" name="Z" min="0" max="1" step="0.05" value="0"></label><label>笑筋（横） <input type="range" name="Ri" min="0" max="1" step="0.05" value="0"></label><label>口角下制筋（下） <input type="range" name="D" min="0" max="1" step="0.05" value="0"></label></div>
+<div class="board" aria-live="polite"></div>
+<div class="pair"><div class="g1"></div><div class="g2"></div></div>
+<div class="talk"></div>
+<h4>ミッション</h4><ol class="missions"><li>笑いをこらえるを合わせる</li><li>目標4つのうち3つを合わせる</li><li>目標4つをすべて合わせる</li></ol></div>
+<p class="muted">学んだところを見直す：<a href="../02_muscle.html#s2">2部2段階 筋肉の向きの合計</a> · <a href="../02_muscle.html#s3">2部3段階 筋肉の組み合わせ</a></p></div>
+<div class="scene" id="atari"><h2>アタリ作業台 — 角度に合う中心線と耳の高さ</h2><div class="box"><b>状況</b> — 向けた角度と上下の角度が与えられます。中心線が移動する距離(半径 = 1)と耳の高さを決めましょう。右は正解の顔です。</div>
+<div class="panel"><div class="ph"><b>操作盤</b><small>緑 = 与えられた環境 · 青 = 自分の決定</small></div>
+<div class="ctrl ctl-env"><label>回した角度 <select name="yaw"><option value="0">0°</option><option value="30" selected>30°</option><option value="45">45°</option><option value="60">60°</option></select></label><label>上下の角度 <select name="pitch"><option value="0" selected>目の高さ</option><option value="20">見下ろし 20°</option><option value="-20">見上げ −20°</option></select></label></div><div class="ctrl ctl-me"><label>中心線の移動 (0 〜 1) <input type="range" name="off" min="0" max="1" step="0.01" value="0"></label><label>耳の高さ <select name="ear"><option value="same" selected>目と同じ高さ</option><option value="up">目より上</option><option value="down">目より下</option></select></label></div>
+<div class="board" aria-live="polite"></div>
+<div class="pair"><div class="g1"></div><div class="g2"></div></div>
+<div class="talk"></div>
+<h4>ミッション</h4><ol class="missions"><li>30°で当てる</li><li>向けた角度3つ以上で当てる</li><li>見下ろし・見上げの両方で耳の高さを当てる</li></ol></div>
+<p class="muted">学んだところを見直す：<a href="../03_atari.html#s2">3部2段階 球とsin</a> · <a href="../03_atari.html#s3">3部3段階 耳の高さ</a></p></div>
+<div class="scene" id="age"><h2>年齢てんびん — たるみ・しわ・骨で年齢を合わせる</h2><div class="box"><b>状況</b> — 人物が与えられます。たるみ、しわの位置の数、骨の強調を決めましょう。30代半ばまでの人物にはしわを入れません。</div>
+<div class="panel"><div class="ph"><b>操作盤</b><small>緑 = 与えられた環境 · 青 = 自分の決定</small></div>
+<div class="ctrl ctl-env"><label>人物 <select name="who"><option value="yeongmi" selected>ユ・ヨンミ (35歳)</option><option value="doctor10">博士の10年後 (推定、45歳)</option><option value="master">師匠 (75歳)</option></select></label></div><div class="ctrl ctl-me"><label>たるみ (0 〜 1) <input type="range" name="sag" min="0" max="1" step="0.05" value="0.5"></label><label>しわの位置の数 <input type="range" name="wn" min="0" max="7" step="1" value="2"></label><label><input type="checkbox" name="bone"> 骨の強調</label></div>
+<div class="board" aria-live="polite"></div>
+<div class="pair"><div class="g1"></div><div class="g2"></div></div>
+<div class="talk"></div>
+<h4>ミッション</h4><ol class="missions"><li>ユ・ヨンミを合わせる — しわ0か所</li><li>博士の10年後を合わせる</li><li>3人の人物をすべて合わせる</li></ol></div>
+<p class="muted">学んだところを見直す：<a href="../04_shape_age.html#s3">4部3段階 しわとたるみ</a> · <a href="../04_shape_age.html#s4">4部4段階 年齢を足す</a></p></div>
+</div></section>
+<section id="wrap"><div class="wrap"><h2>しめくくり — 4つの作業台を1つにまとめると</h2>
+<div class="box"><p>感情チューナーで決めた表情の数字は筋肉ひっぱりの目標になり、アタリ作業台の角度の上に乗り、年齢てんびんで同じ顔の別の年齢を作ります。6部の診断順序(理由 → 筋肉 → 角度 → 年齢 → デフォルメ)と同じ順番です。</p>
+<p><b>実際の絵につなげる</b> — ① 場面の理由を1行で書き、感情チューナーで表情の数字を決めます。② 混ざった感情なら、筋肉の比率を決めます。③ 角度を決めてアタリを引きます。④ 人物の年齢と顔の形を確認します。⑤ 各部の「AIの結果、そのまま使っていい？」の文のかけらを集めて依頼文を作り、6部の診断表で結果を点検します。</p>
+<p class="hint">注意点：この練習場の基準値(距離0.25、差0.1、中心線±0.05、たるみ±0.05)と、すべての見本の値は、原理を示すための例です。</p></div>
+<div class="next"><a href="../06_failure_lab.html">← 6部 失敗事例の実験室</a><a href="../index.html">目次へ →</a></div></div></section>
+<section id="kg"><div class="wrap"><h2>知識索引 — このページの用語を探す</h2>
+<p class="muted">このページに出てきた概念・方法・たとえ・使い道を集めました。検索して、「説明を見に行く」で本文に戻れます。</p><div id="kg-mount"></div></div></section>
+<section id="export"><div class="wrap"><h2>オントロジー・書誌パッケージをダウンロード</h2>
+<p class="muted">知識索引を出典と一緒にファイルでダウンロードします。書誌管理はBibTeX・RIS、オントロジー編集はTurtle、グラフツールはCSV、複数ページの統合はkg.jsonです。</p><div id="export-mount"></div></div></section>
+<script type="application/json" id="kg-raw">{"version": "1.3", "page": "practice_index", "series": "구조 먼저 그리기 연구실 10 · 얼굴 기본편", "nodes": [{"id": "lab:application/practice", "type": "Application", "label": {"ko": "실전 연습장", "en": "Practice set", "ja": "実戦練習場"}, "page": "practice/index.html", "anchor": "#emo", "definition": {"ko": "감정 조율대·근육 당기기·아타리 작업대·나이 저울", "ja": "感情調整台・筋肉引き・アタリ作業台・年齢てんびん"}, "source": "lab:work/structure_first_drawing_09"}], "edges": []}</script>
+<script type="application/ld+json" id="kg-ld">{"@context": {"@vocab": "urn:lab:", "skos": "http://www.w3.org/2004/02/skos/core#", "schema": "https://schema.org/"}, "@graph": [{"@id": "urn:lab:application/practice", "@type": "Application", "skos:prefLabel": [{"@value": "실전 연습장", "@language": "ko"}, {"@value": "Practice set", "@language": "en"}], "skos:definition": "감정 조율대·근육 당기기·아타리 작업대·나이 저울", "schema:url": "https://adminmrobo.github.io/drawing_lab_10/practice/index.html#emo"}]}</script>
+<script type="application/json" id="refs-csl">[{"id": "studio_hard_deluxe_expression", "title": "デジタルツールで描く！感情があふれ出るキャラの表情の描き方 — 第1章 基本編 (p.16~44)", "author": "スタジオ・ハードデラックス", "year": 2015, "note": "マイナビ. 표정이 생기는 까닭, 기본 감정, 얼굴 부위, 뼈와 근육, 나이와 주름, 윤곽, 디폴메, 아타리의 원리만 참고. 그림·문장·도식·구성 순서는 옮기지 않음."}, {"id": "plutchik_1980", "title": "Emotion: A Psychoevolutionary Synthesis", "author": "Robert Plutchik", "year": 1980, "note": "Harper & Row — 감정의 바퀴(여덟 기본 감정, 세기, 이웃 감정의 섞임)"}, {"id": "ekman_friesen_1971", "title": "Constants across cultures in the face and emotion", "author": "Paul Ekman, Wallace V. Friesen", "year": 1971, "note": "Journal of Personality and Social Psychology 17(2), 124-129 — 기본 감정 여섯 가지"}, {"id": "ekman_friesen_1978_facs", "title": "Facial Action Coding System", "author": "Paul Ekman, Wallace V. Friesen", "year": 1978, "note": "Consulting Psychologists Press — 표정을 근육 단위로 나눠 기록하는 체계"}, {"id": "barrett_2019", "title": "Emotional Expressions Reconsidered: Challenges to Inferring Emotion From Human Facial Movements", "author": "Lisa Feldman Barrett et al.", "year": 2019, "note": "Psychological Science in the Public Interest 20(1), 1-68 — 기본 감정이 어디서나 같다는 주장을 다시 따진 연구"}, {"id": "brennan_1985", "title": "Caricature Generator: The Dynamic Exaggeration of Faces by Computer", "author": "Susan E. Brennan", "year": 1985, "note": "Leonardo 18(3), 170-178 — 평균 얼굴과의 차이를 키우는 자동 캐리커처"}, {"id": "zeiler_fergus_2014", "title": "Visualizing and Understanding Convolutional Networks", "author": "Matthew D. Zeiler, Rob Fergus", "year": 2014, "note": "ECCV 2014. arXiv:1311.2901 — 일부를 가려 무엇이 판단에 중요한지 재는 방법"}, {"id": "rombach_2022_ldm", "title": "High-Resolution Image Synthesis with Latent Diffusion Models", "author": "Robin Rombach et al.", "year": 2022, "note": "CVPR 2022. arXiv:2112.10752 — 글 지시로 그림을 만드는 확산 모델(부분 수정 포함)"}, {"id": "prev_09", "title": "구조 먼저 그리기 연구실 09 · 헤어 캐스팅 편", "author": "Ahn Sangsun", "year": 2026, "note": "앞 편. 헤어를 좌표로, 배역을 거리로. https://adminmrobo.github.io/drawing_lab_09/"}, {"id": "prev_08", "title": "구조 먼저 그리기 연구실 08 · 감정 세기 편", "author": "Ahn Sangsun", "year": 2026, "note": "같은 책 2장 실천편. https://adminmrobo.github.io/drawing_lab_08/"}, {"id": "prev_06", "title": "구조 먼저 그리기 연구실 06 · 표정 편", "author": "Ahn Sangsun", "year": 2026, "note": "같은 책 3장 응용편. https://adminmrobo.github.io/drawing_lab_06/"}, {"id": "prev_series", "title": "구조 먼저 보는 캐릭터 그리기 연구실", "author": "Ahn Sangsun", "year": 2026, "note": "첫 시리즈. 구조·빛·주름 기초. https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/"}]</script>
+<script type="application/json" id="page-meta">{"title": "practice_index", "series": "構造から描く研究室 10 · 顔の基本編", "creator": [{"name": "Ahn Sangsun", "role": "author", "affiliation": "(주)M-Robo"}], "date": "2026-12-04", "version": "v1.1", "license": "캐릭터·그림 무단 사용 금지", "series_ko": "구조 먼저 그리기 연구실 10 · 얼굴 기본편", "language": ["ja"], "translationOf": "index.html"}</script>
+<footer><div class="wrap">
+<h3>出典・参考</h3>
+<div class="tbl"><table><thead><tr><th>#</th><th>資料</th><th>どこで使ったか</th></tr></thead><tbody><tr><td>[1]</td><td>スタジオ・ハードデラックス (2015). デジタルツールで描く！感情があふれ出るキャラの表情の描き方 — 第1章 基本編 (p.16~44)</td><td>マイナビ. 表情が生まれる理由、基本感情、顔のパーツ、骨と筋肉、年齢としわ、輪郭、デフォルメ、アタリの原理だけを参考。絵・文章・図・構成の順番は写していません。</td></tr><tr><td>[2]</td><td>Robert Plutchik (1980). Emotion: A Psychoevolutionary Synthesis</td><td>Harper &amp; Row — 感情の輪（8つの基本感情、強さ、隣り合う感情の混ざり）</td></tr><tr><td>[3]</td><td>Paul Ekman, Wallace V. Friesen (1971). Constants across cultures in the face and emotion</td><td>Journal of Personality and Social Psychology 17(2), 124-129 — 6つの基本感情</td></tr><tr><td>[4]</td><td>Paul Ekman, Wallace V. Friesen (1978). Facial Action Coding System</td><td>Consulting Psychologists Press — 表情を筋肉単位に分けて記録するシステム</td></tr><tr><td>[5]</td><td>Lisa Feldman Barrett et al. (2019). Emotional Expressions Reconsidered: Challenges to Inferring Emotion From Human Facial Movements</td><td>Psychological Science in the Public Interest 20(1), 1-68 — 基本感情がどこでも同じだという主張を見直した研究</td></tr><tr><td>[6]</td><td>Susan E. Brennan (1985). Caricature Generator: The Dynamic Exaggeration of Faces by Computer</td><td>Leonardo 18(3), 170-178 — 平均的な顔との差を大きくする自動カリカチュア</td></tr><tr><td>[7]</td><td>Matthew D. Zeiler, Rob Fergus (2014). Visualizing and Understanding Convolutional Networks</td><td>ECCV 2014. arXiv:1311.2901 — 一部を隠して、何が判断に重要かを測る方法</td></tr><tr><td>[8]</td><td>Robin Rombach et al. (2022). High-Resolution Image Synthesis with Latent Diffusion Models</td><td>CVPR 2022. arXiv:2112.10752 — 文章の指示で絵を作る拡散モデル（部分修正を含む）</td></tr><tr><td>[9]</td><td>Ahn Sangsun (2026). 構造から描く研究室 09 · ヘアキャスティング編</td><td>前の編。ヘアを座標で、配役を距離で。https://adminmrobo.github.io/drawing_lab_09/</td></tr><tr><td>[10]</td><td>Ahn Sangsun (2026). 構造から描く研究室 08 · 感情の強さ編</td><td>同じ本の第2章 実践編。https://adminmrobo.github.io/drawing_lab_08/</td></tr><tr><td>[11]</td><td>Ahn Sangsun (2026). 構造から描く研究室 06 · 表情編</td><td>同じ本の第3章 応用編。https://adminmrobo.github.io/drawing_lab_06/</td></tr><tr><td>[12]</td><td>Ahn Sangsun (2026). 構造から見るキャラクター描画研究室</td><td>最初のシリーズ。構造・光・しわの基礎。https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/</td></tr></tbody></table></div>
+<h3>例示値・説明用の数字</h3>
+<p>表情ベクトル（目の開き・眉の内側・口角・口の開き）と6つの感情の見本の値、8つの状況とテスト顔24個のゆらぎ、筋肉の方向と筋肉の強さの式、肉の厚みの式、アタリの比率、輪郭グループの中心と3つ目の軸、しわの位置の年齢しきい値（38・42・45・50・52・58・62歳）とたるみの式（（年齢 − 30）÷ 50）、線14本の長さ・重要度、誇張の倍率、1回の誤差 2px、明るさスコアの式、評価団の点数、ショウジョウバエの判定は、すべて原理を示すための例示値です。実際の顔・作品・ツールごとに異なります。実験の顔は、ページの中で数字から直接描いた単純な図です。</p>
+<p>登場人物はすべて成人です。ハル・シア・モアは20代、ユ・ヨンミは30代半ば、博士は30代の成人男性、作画の先生は30代以上、師匠は75歳（物語の中の設定）です。博士の10年後・20年後の姿はすべて推定です。顔の形や目尻から読む性格の印象は絵で使う約束事にすぎず、実在の人の性格を顔で判断することはできません。</p>
+<p>キャラクターの名前・設定・絵は、著作権者 Ahn Sangsun の許可なく使用できません。キャラクターの絵：<a href="https://github.com/adminmrobo/fruitfly-lab-expressions">fruitfly-lab-expressions</a>。</p>
+<p>文 · Ahn Sangsun (株式会社M-Robo 代表) · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">著者紹介</a> · 2026-12-04 · v1.1</p>
+<p><a href="../index.html">目次</a> · <a href="../01_emotion.html">1部</a> · <a href="../02_muscle.html">2部</a> · <a href="../03_atari.html">3部</a> · <a href="../04_shape_age.html">4部</a> · <a href="../05_deform.html">5部</a> · <a href="../06_failure_lab.html">6部</a> · <a href="../practice/index.html">7部 実戦練習場</a> · <a href="https://github.com/adminmrobo/drawing_lab_10">リポジトリ</a></p>
+</div></footer>
+<script src="../assets/panels.ja.js"></script>
+</body></html>

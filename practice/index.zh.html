@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><!-- i18n:switcher --><style data-i18n-sw>.i18n-pick{display:inline-flex;align-items:center;gap:4px;margin:0 8px;font:inherit;font-size:13px;white-space:nowrap}.i18n-pick select{font:inherit;font-size:13px;padding:3px 6px;border-radius:8px;border:1px solid var(--rule,rgba(128,128,128,.5));background:var(--panel,Canvas);color:var(--text,CanvasText)}.i18n-pick.float{position:fixed;top:calc(8px + env(safe-area-inset-top,0px));right:max(8px,env(safe-area-inset-right,0px));z-index:9998}#i18nBanner{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:max(14px,env(safe-area-inset-bottom,0px));z-index:9999;font:14px/1.3 var(--font,system-ui,sans-serif)}#i18nBanner>button{border-radius:999px;padding:9px 14px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);color:var(--text,#eceaf3);box-shadow:0 4px 14px rgba(0,0,0,.35);cursor:pointer;font:inherit}#i18nBanner ul{position:absolute;right:0;bottom:calc(100% + 8px);margin:0;padding:6px;list-style:none;min-width:150px;border-radius:12px;border:1px solid var(--rule,#363a52);background:var(--panel,#1c1e2d);box-shadow:0 8px 24px rgba(0,0,0,.4)}#i18nBanner ul[hidden]{display:none}#i18nBanner a{display:block;padding:7px 10px;border-radius:8px;color:var(--text,#eceaf3);text-decoration:none}#i18nBanner a:hover,#i18nBanner a:focus-visible{background:var(--panel2,#25283a)}#i18nBanner a[aria-current]{color:var(--amber,#f1b646);font-weight:700}@media print{#i18nBanner,.i18n-pick{display:none!important}}</style><script data-i18n-skip>(function(){var C={"langs": [["ko", "한국어"], ["en", "English"], ["zh", "中文"], ["ja", "日本語"], ["uz", "Oʻzbekcha"], ["ru", "Русский"], ["vi", "Tiếng Việt"]], "urls": {"ko": "index.html", "en": "index.en.html", "zh": "index.zh.html", "ja": "index.ja.html", "uz": "index.uz.html", "ru": "index.ru.html", "vi": "index.vi.html"}, "cur": "zh", "auto": true, "key": "drawing_lab_lang", "hosts": [["#langSw", "append"], ["nav.top .brand", "after"], ["nav .in", "append"], ["nav", "append"]], "banner": true, "select": true},cur=C.cur,ok={},de=document.documentElement;C.langs.forEach(function(l){ok[l[0]]=1});
+function U(l){return C.urls[l]}
+function save(l){try{localStorage.setItem(C.key,l)}catch(e){}}
+function saved(){try{return localStorage.getItem(C.key)}catch(e){return null}}
+function go(l){location.replace(U(l)+'?lang='+l+location.hash)}
+var shown=function(){de.style.visibility=''};
+function tryGo(l){if(location.protocol==='file:'){go(l);return}
+ de.style.visibility='hidden';var t=setTimeout(shown,2500);
+ try{fetch(U(l),{method:'HEAD',cache:'no-store'}).then(function(r){if(r.ok)go(l);else{clearTimeout(t);shown()}},function(){clearTimeout(t);shown()})}catch(e){clearTimeout(t);shown()}}
+var q=null;try{q=new URLSearchParams(location.search).get('lang')}catch(e){}
+if(q&&ok[q]){save(q);if(q!==cur){tryGo(q);}}
+else if(cur==='ko'&&C.auto){var s=saved(),to=null;
+ if(s&&ok[s]){if(s!=='ko')to=s;}
+ else if(location.protocol!=='file:'){var same=false;try{same=!!document.referrer&&new URL(document.referrer).origin===location.origin}catch(e){}
+  if(!same){var nav=(navigator.languages||[navigator.language||'']).map(function(x){return String(x).slice(0,2).toLowerCase()});
+   for(var i=0;i<nav.length;i++){if(nav[i]==='ko')break;if(ok[nav[i]]){to=nav[i];break;}}}}
+ if(to)tryGo(to);}
+function pick(l){save(l);location.href=U(l)+'?lang='+l+location.hash;}
+function name(l){for(var i=0;i<C.langs.length;i++)if(C.langs[i][0]===l)return C.langs[i][1];return l}
+function mount(){if(document.getElementById('i18nSel'))return;
+ if(C.select){var w=document.createElement('span');w.className='i18n-pick';w.innerHTML='<span aria-hidden="true">🌐</span>';
+  var s=document.createElement('select');s.id='i18nSel';s.setAttribute('aria-label','Language');
+  C.langs.forEach(function(l){var o=document.createElement('option');o.value=l[0];o.textContent=l[1];if(l[0]===cur)o.selected=true;s.appendChild(o);});
+  s.addEventListener('change',function(){pick(s.value)});w.appendChild(s);var put=false;
+  for(var i=0;i<C.hosts.length&&!put;i++){var h=document.querySelector(C.hosts[i][0]);if(!h)continue;var m=C.hosts[i][1];
+   if(m==='after')h.insertAdjacentElement('afterend',w);else if(m==='before')h.insertAdjacentElement('beforebegin',w);else h.appendChild(w);put=true;}
+  if(!put){w.classList.add('float');document.body.appendChild(w);}}
+ if(C.banner&&!document.getElementById('i18nBanner')){var b=document.createElement('div');b.id='i18nBanner';
+  var bt=document.createElement('button');bt.type='button';bt.setAttribute('aria-haspopup','true');bt.setAttribute('aria-expanded','false');bt.textContent='🌐 '+name(cur);
+  var ul=document.createElement('ul');ul.hidden=true;ul.setAttribute('role','menu');
+  C.langs.forEach(function(l){var li=document.createElement('li'),a=document.createElement('a');a.href=U(l[0])+'?lang='+l[0];a.textContent=l[1];a.lang=l[0];a.setAttribute('role','menuitem');
+   if(l[0]===cur)a.setAttribute('aria-current','true');a.addEventListener('click',function(e){e.preventDefault();pick(l[0])});li.appendChild(a);ul.appendChild(li);});
+  function close(){ul.hidden=true;bt.setAttribute('aria-expanded','false')}
+  bt.addEventListener('click',function(e){e.stopPropagation();ul.hidden=!ul.hidden;bt.setAttribute('aria-expanded',String(!ul.hidden))});
+  document.addEventListener('click',function(e){if(!b.contains(e.target))close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){close();bt.focus&&!ul.hidden&&bt.focus()}});
+  b.appendChild(ul);b.appendChild(bt);document.body.appendChild(b);}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();})();</script><!-- /i18n:switcher -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>先画结构研究室 10 · 脸部基础篇 第 7 部 — 实战练习场</title>
+<meta name="description" content="在情绪调节台（用表情数值对准情绪）、肌肉拉动（把嘴角拉到目标位置）、定位线操作台（符合角度的中心线与耳朵高度）、年龄秤（用下垂·皱纹·骨骼对准年龄）四处，综合练习第 1~6 部。">
+<meta property="og:type" content="article"><meta property="og:title" content="先画结构研究室 10 · 脸部基础篇 第 7 部 — 实战练习场"><meta property="og:description" content="在情绪调节台（用表情数值对准情绪）、肌肉拉动（把嘴角拉到目标位置）、定位线操作台（符合角度的中心线与耳朵高度）、年龄秤（用下垂·皱纹·骨骼对准年龄）四处，综合练习第 1~6 部。">
+<meta property="og:image" content="https://adminmrobo.github.io/drawing_lab_10/assets/og/og_07.jpg"><meta property="og:url" content="https://adminmrobo.github.io/drawing_lab_10/practice/index.html"><meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Ahn Sangsun">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/lab.css">
+<link rel="alternate" hreflang="ko" href="index.html"><link rel="alternate" hreflang="en" href="index.en.html"><link rel="alternate" hreflang="zh-CN" href="index.zh.html"><link rel="alternate" hreflang="ja" href="index.ja.html"><link rel="alternate" hreflang="uz" href="index.uz.html"><link rel="alternate" hreflang="ru" href="index.ru.html"><link rel="alternate" hreflang="vi" href="index.vi.html"><link rel="alternate" hreflang="x-default" href="index.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"Noto Sans SC",system-ui,sans-serif}</style><style data-i18n-cjk>*{word-break:normal!important;line-break:strict}</style>
+<style>details.abbr dl{grid-template-columns:minmax(0,max-content) minmax(0,1fr)}details.abbr dt,details.abbr dd{min-width:0;overflow-wrap:anywhere}@media(max-width:560px){details.abbr dl{grid-template-columns:1fr}}select{max-width:100%;min-width:0;text-overflow:ellipsis}label:has(select){min-width:0;max-width:100%}</style></head>
+<body data-root="../">
+<div id="prog"></div>
+<nav class="top"><div class="row"><a class="logo" href="../index.html">先画结构 <i>· 脸部基础篇</i></a><div class="links"><a href="#emo">情绪调节台</a><a href="#pull">肌肉拉动</a><a href="#atari">定位线操作台</a><a href="#age">年龄秤</a><a href="#wrap">收尾</a></div></div></nav>
+<div class="cover"><div class="frame" data-img="cover_07"><img class="art" src="../assets/img/cover_07.webp" alt="研究室练习场 · 在滑块操作面板前的 Haru 和博士，旁观的师父，加油的果蝇" width="1600" height="900" fetchpriority="high" decoding="async"></div></div>
+<header class="hero"><div class="wrap"><span class="kicker">第 7 部 · 最后一章</span><h1>实战练习场</h1>
+<p class="lead">亲手操作四个操作台。<span style="color:var(--green)">绿色面板</span>是给定的环境（目标情绪·目标嘴角·角度·人物），<span style="color:var(--blue)">蓝色面板</span>是你的决定。任务需要亲手操作才会判定。</p>
+<p class="byline">文 · Ahn Sangsun（M-Robo 公司 CEO） · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">作者介绍</a> · 2026-12-04 · v1.1</p></div></header>
+<section id="practice"><div class="wrap">
+<div class="tabs" role="tablist"><button type="button" data-t="emo">情绪调节台</button><button type="button" data-t="pull">肌肉拉动</button><button type="button" data-t="atari">定位线操作台</button><button type="button" data-t="age">年龄秤</button></div>
+<div class="scene" id="emo"><h2>情绪调节台 — 用表情数值对准情绪</h2><div class="box"><b>情境</b> — 给出一个目标情绪。移动 Haru 的四个表情数值，使其与目标样本的距离在 0.25 以下，并且最接近的情绪就是目标情绪。初始的脸是无表情。</div>
+<div class="panel"><div class="ph"><b>操作面板</b><small>绿色 = 给定的环境 · 蓝色 = 你的决定</small></div>
+<div class="ctrl ctl-env"><label>目标情绪 <select name="target"><option value="joy" selected>喜悦</option><option value="anger">愤怒</option><option value="sad">悲伤</option><option value="surprise">惊讶</option><option value="fear">恐惧</option><option value="disgust">厌恶</option></select></label></div><div class="ctrl ctl-me"><label>睁眼（闭 0 ~ 大睁 1） <input type="range" name="eye" min="0" max="1" step="0.05" value="0.6"></label><label>眉头内侧（下压 −1 ~ 上扬 1） <input type="range" name="brow" min="-1" max="1" step="0.05" value="0"></label><label>嘴角（下垂 −1 ~ 上扬 1） <input type="range" name="corner" min="-1" max="1" step="0.05" value="0"></label><label>张嘴（0 ~ 1） <input type="range" name="open" min="0" max="1" step="0.05" value="0"></label></div>
+<div class="board" aria-live="polite"></div>
+<div class="pair"><div class="g1"></div><div class="g2"></div></div>
+<div class="talk"></div>
+<h4>任务</h4><ol class="missions"><li>对准喜悦</li><li>对准恐惧 — 别和惊讶混淆</li><li>六种情绪各对准一次</li></ol></div>
+<p class="muted">回顾学过的内容：<a href="../01_emotion.html#s2">第 1 部第 2 步 表情向量</a> · <a href="../01_emotion.html#s4">第 1 部第 4 步 眉毛</a></p></div>
+<div class="scene" id="pull"><h2>肌肉拉动 — 把嘴角拉到目标位置</h2><div class="box"><b>情境</b> — 给出一个目标嘴形。确定三块肌肉的力度，使相加后的箭头落在目标（绿色圆）0.1 以内。</div>
+<div class="panel"><div class="ph"><b>操作面板</b><small>绿色 = 给定的环境 · 蓝色 = 你的决定</small></div>
+<div class="ctrl ctl-env"><label>目标嘴形 <select name="target"><option value="smile">开怀大笑</option><option value="hold" selected>憋笑</option><option value="wide">咬紧牙关向侧拉</option><option value="down">下垂的嘴</option></select></label></div><div class="ctrl ctl-me"><label>颧大肌（外上方） <input type="range" name="Z" min="0" max="1" step="0.05" value="0"></label><label>笑肌（侧向） <input type="range" name="Ri" min="0" max="1" step="0.05" value="0"></label><label>降口角肌（向下） <input type="range" name="D" min="0" max="1" step="0.05" value="0"></label></div>
+<div class="board" aria-live="polite"></div>
+<div class="pair"><div class="g1"></div><div class="g2"></div></div>
+<div class="talk"></div>
+<h4>任务</h4><ol class="missions"><li>对准憋笑</li><li>四个目标中对准三个</li><li>四个目标全部对准</li></ol></div>
+<p class="muted">回顾学过的内容：<a href="../02_muscle.html#s2">第 2 部第 2 步 肌肉方向的合成</a> · <a href="../02_muscle.html#s3">第 2 部第 3 步 肌肉组合</a></p></div>
+<div class="scene" id="atari"><h2>定位线操作台 — 符合角度的中心线与耳朵高度</h2><div class="box"><b>情境</b> — 给出转动角度和上下角度。确定中心线要移动的距离（半径 = 1）和耳朵的高度。右边是正确答案的脸。</div>
+<div class="panel"><div class="ph"><b>操作面板</b><small>绿色 = 给定的环境 · 蓝色 = 你的决定</small></div>
+<div class="ctrl ctl-env"><label>转动角度 <select name="yaw"><option value="0">0°</option><option value="30" selected>30°</option><option value="45">45°</option><option value="60">60°</option></select></label><label>上下角度 <select name="pitch"><option value="0" selected>平视</option><option value="20">俯视 20°</option><option value="-20">仰视 −20°</option></select></label></div><div class="ctrl ctl-me"><label>中心线移动（0 ~ 1） <input type="range" name="off" min="0" max="1" step="0.01" value="0"></label><label>耳朵高度 <select name="ear"><option value="same" selected>与眼睛同高</option><option value="up">高于眼睛</option><option value="down">低于眼睛</option></select></label></div>
+<div class="board" aria-live="polite"></div>
+<div class="pair"><div class="g1"></div><div class="g2"></div></div>
+<div class="talk"></div>
+<h4>任务</h4><ol class="missions"><li>在 30° 时答对</li><li>在三个以上的转动角度答对</li><li>俯视·仰视两种情况的耳朵高度都答对</li></ol></div>
+<p class="muted">回顾学过的内容：<a href="../03_atari.html#s2">第 3 部第 2 步 球体与 sin</a> · <a href="../03_atari.html#s3">第 3 部第 3 步 耳朵高度</a></p></div>
+<div class="scene" id="age"><h2>年龄秤 — 用下垂·皱纹·骨骼对准年龄</h2><div class="box"><b>情境</b> — 给出一个人物。确定下垂、皱纹位置数量和骨骼强调。30 多岁中期以前的人物不画皱纹。</div>
+<div class="panel"><div class="ph"><b>操作面板</b><small>绿色 = 给定的环境 · 蓝色 = 你的决定</small></div>
+<div class="ctrl ctl-env"><label>人物 <select name="who"><option value="yeongmi" selected>柳英美（35 岁）</option><option value="doctor10">博士 10 年后（推测，45 岁）</option><option value="master">师父（75 岁）</option></select></label></div><div class="ctrl ctl-me"><label>下垂（0 ~ 1） <input type="range" name="sag" min="0" max="1" step="0.05" value="0.5"></label><label>皱纹位置数量 <input type="range" name="wn" min="0" max="7" step="1" value="2"></label><label><input type="checkbox" name="bone"> 骨骼强调</label></div>
+<div class="board" aria-live="polite"></div>
+<div class="pair"><div class="g1"></div><div class="g2"></div></div>
+<div class="talk"></div>
+<h4>任务</h4><ol class="missions"><li>对准柳英美 — 皱纹 0 处</li><li>对准博士 10 年后</li><li>三个人物全部对准</li></ol></div>
+<p class="muted">回顾学过的内容：<a href="../04_shape_age.html#s3">第 4 部第 3 步 皱纹与下垂</a> · <a href="../04_shape_age.html#s4">第 4 部第 4 步 加年龄</a></p></div>
+</div></section>
+<section id="wrap"><div class="wrap"><h2>收尾 — 把四个操作台合而为一</h2>
+<div class="box"><p>在情绪调节台定下的表情数值成为肌肉拉动的目标，再放到定位线操作台的角度上，用年龄秤做出同一张脸的不同年龄。这与第 6 部的诊断顺序（原因 → 肌肉 → 角度 → 年龄 → Q版变形）是同一个次序。</p>
+<p><b>接到实际绘画</b> — ① 用一句话写下场景的原因，在情绪调节台上定好表情数字。② 如果是混合情绪，定好肌肉比例。③ 定好角度，画辅助线。④ 确认人物的年龄和脸型。⑤ 收集各部分'AI 结果，可以直接用吗？'中的句子片段写成请求，用第 6 部分的诊断表检查结果。</p>
+<p class="hint">注意事项：本练习场的基准值（距离 0.25、差 0.1、中心线 ±0.05、下垂 ±0.05）以及所有样本值，都是为展示原理而设的示例。</p></div>
+<div class="next"><a href="../06_failure_lab.html">← 第 6 部 失败案例实验室</a><a href="../index.html">返回目录 →</a></div></div></section>
+<section id="kg"><div class="wrap"><h2>知识索引——查找本页的词语</h2>
+<p class="muted">汇集了本页出现的概念·方法·比喻·用途。可以搜索，并通过“前往查看说明”回到正文。</p><div id="kg-mount"></div></div></section>
+<section id="export"><div class="wrap"><h2>下载本体·文献包</h2>
+<p class="muted">将知识索引连同出处下载为文件。文献管理用 BibTeX·RIS，本体编辑用 Turtle，图工具用 CSV，合并多个页面用 kg.json。</p><div id="export-mount"></div></div></section>
+<script type="application/json" id="kg-raw">{"version": "1.3", "page": "practice_index", "series": "구조 먼저 그리기 연구실 10 · 얼굴 기본편", "nodes": [{"id": "lab:application/practice", "type": "Application", "label": {"ko": "실전 연습장", "en": "Practice set", "zh": "实战练习场"}, "page": "practice/index.html", "anchor": "#emo", "definition": {"ko": "감정 조율대·근육 당기기·아타리 작업대·나이 저울", "zh": "情绪调节台·肌肉牵拉·辅助线工作台·年龄天平"}, "source": "lab:work/structure_first_drawing_09"}], "edges": []}</script>
+<script type="application/ld+json" id="kg-ld">{"@context": {"@vocab": "urn:lab:", "skos": "http://www.w3.org/2004/02/skos/core#", "schema": "https://schema.org/"}, "@graph": [{"@id": "urn:lab:application/practice", "@type": "Application", "skos:prefLabel": [{"@value": "실전 연습장", "@language": "ko"}, {"@value": "Practice set", "@language": "en"}], "skos:definition": "감정 조율대·근육 당기기·아타리 작업대·나이 저울", "schema:url": "https://adminmrobo.github.io/drawing_lab_10/practice/index.html#emo"}]}</script>
+<script type="application/json" id="refs-csl">[{"id": "studio_hard_deluxe_expression", "title": "デジタルツールで描く！感情があふれ出るキャラの表情の描き方 — 第1章 基本編 (p.16~44)", "author": "スタジオ・ハードデラックス", "year": 2015, "note": "マイナビ. 표정이 생기는 까닭, 기본 감정, 얼굴 부위, 뼈와 근육, 나이와 주름, 윤곽, 디폴메, 아타리의 원리만 참고. 그림·문장·도식·구성 순서는 옮기지 않음."}, {"id": "plutchik_1980", "title": "Emotion: A Psychoevolutionary Synthesis", "author": "Robert Plutchik", "year": 1980, "note": "Harper & Row — 감정의 바퀴(여덟 기본 감정, 세기, 이웃 감정의 섞임)"}, {"id": "ekman_friesen_1971", "title": "Constants across cultures in the face and emotion", "author": "Paul Ekman, Wallace V. Friesen", "year": 1971, "note": "Journal of Personality and Social Psychology 17(2), 124-129 — 기본 감정 여섯 가지"}, {"id": "ekman_friesen_1978_facs", "title": "Facial Action Coding System", "author": "Paul Ekman, Wallace V. Friesen", "year": 1978, "note": "Consulting Psychologists Press — 표정을 근육 단위로 나눠 기록하는 체계"}, {"id": "barrett_2019", "title": "Emotional Expressions Reconsidered: Challenges to Inferring Emotion From Human Facial Movements", "author": "Lisa Feldman Barrett et al.", "year": 2019, "note": "Psychological Science in the Public Interest 20(1), 1-68 — 기본 감정이 어디서나 같다는 주장을 다시 따진 연구"}, {"id": "brennan_1985", "title": "Caricature Generator: The Dynamic Exaggeration of Faces by Computer", "author": "Susan E. Brennan", "year": 1985, "note": "Leonardo 18(3), 170-178 — 평균 얼굴과의 차이를 키우는 자동 캐리커처"}, {"id": "zeiler_fergus_2014", "title": "Visualizing and Understanding Convolutional Networks", "author": "Matthew D. Zeiler, Rob Fergus", "year": 2014, "note": "ECCV 2014. arXiv:1311.2901 — 일부를 가려 무엇이 판단에 중요한지 재는 방법"}, {"id": "rombach_2022_ldm", "title": "High-Resolution Image Synthesis with Latent Diffusion Models", "author": "Robin Rombach et al.", "year": 2022, "note": "CVPR 2022. arXiv:2112.10752 — 글 지시로 그림을 만드는 확산 모델(부분 수정 포함)"}, {"id": "prev_09", "title": "구조 먼저 그리기 연구실 09 · 헤어 캐스팅 편", "author": "Ahn Sangsun", "year": 2026, "note": "앞 편. 헤어를 좌표로, 배역을 거리로. https://adminmrobo.github.io/drawing_lab_09/"}, {"id": "prev_08", "title": "구조 먼저 그리기 연구실 08 · 감정 세기 편", "author": "Ahn Sangsun", "year": 2026, "note": "같은 책 2장 실천편. https://adminmrobo.github.io/drawing_lab_08/"}, {"id": "prev_06", "title": "구조 먼저 그리기 연구실 06 · 표정 편", "author": "Ahn Sangsun", "year": 2026, "note": "같은 책 3장 응용편. https://adminmrobo.github.io/drawing_lab_06/"}, {"id": "prev_series", "title": "구조 먼저 보는 캐릭터 그리기 연구실", "author": "Ahn Sangsun", "year": 2026, "note": "첫 시리즈. 구조·빛·주름 기초. https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/"}]</script>
+<script type="application/json" id="page-meta">{"title": "practice_index", "series": "结构优先绘画研究室 10 · 面部基础篇", "creator": [{"name": "Ahn Sangsun", "role": "author", "affiliation": "(주)M-Robo"}], "date": "2026-12-04", "version": "v1.1", "license": "캐릭터·그림 무단 사용 금지", "series_ko": "구조 먼저 그리기 연구실 10 · 얼굴 기본편", "language": ["zh"], "translationOf": "index.html"}</script>
+<footer><div class="wrap">
+<h3>出处·参考</h3>
+<div class="tbl"><table><thead><tr><th>#</th><th>资料</th><th>用在哪里</th></tr></thead><tbody><tr><td>[1]</td><td>スタジオ・ハードデラックス (2015). デジタルツールで描く！感情があふれ出るキャラの表情の描き方 — 第1章 基本編 (p.16~44)</td><td>マイナビ。仅参考表情产生的原因、基本情绪、面部部位、骨骼与肌肉、年龄与皱纹、轮廓、Q版变形、辅助线的原理。未搬用图·文字·图解·结构顺序。</td></tr><tr><td>[2]</td><td>Robert Plutchik (1980). Emotion: A Psychoevolutionary Synthesis</td><td>Harper &amp; Row — 情绪之轮（八种基本情绪、强度、相邻情绪的混合）</td></tr><tr><td>[3]</td><td>Paul Ekman, Wallace V. Friesen (1971). Constants across cultures in the face and emotion</td><td>Journal of Personality and Social Psychology 17(2), 124-129 — 六种基本情绪</td></tr><tr><td>[4]</td><td>Paul Ekman, Wallace V. Friesen (1978). Facial Action Coding System</td><td>Consulting Psychologists Press — 将表情按肌肉单位分解记录的系统</td></tr><tr><td>[5]</td><td>Lisa Feldman Barrett et al. (2019). Emotional Expressions Reconsidered: Challenges to Inferring Emotion From Human Facial Movements</td><td>Psychological Science in the Public Interest 20(1), 1-68 — 重新审视“基本情绪处处相同”这一主张的研究</td></tr><tr><td>[6]</td><td>Susan E. Brennan (1985). Caricature Generator: The Dynamic Exaggeration of Faces by Computer</td><td>Leonardo 18(3), 170-178 — 放大与平均脸差异的自动漫画化</td></tr><tr><td>[7]</td><td>Matthew D. Zeiler, Rob Fergus (2014). Visualizing and Understanding Convolutional Networks</td><td>ECCV 2014. arXiv:1311.2901 — 遮住一部分以测量什么对判断重要的方法</td></tr><tr><td>[8]</td><td>Robin Rombach et al. (2022). High-Resolution Image Synthesis with Latent Diffusion Models</td><td>CVPR 2022. arXiv:2112.10752 — 根据文字指令生成图像的扩散模型（含局部修改）</td></tr><tr><td>[9]</td><td>Ahn Sangsun（2026）。结构优先绘画研究室 09 · 发型选角篇</td><td>前一篇。把发型化为坐标，把角色化为距离。https://adminmrobo.github.io/drawing_lab_09/</td></tr><tr><td>[10]</td><td>Ahn Sangsun（2026）。结构优先绘画研究室 08 · 情绪强度篇</td><td>同一本书第 2 章实践篇。https://adminmrobo.github.io/drawing_lab_08/</td></tr><tr><td>[11]</td><td>Ahn Sangsun（2026）。结构优先绘画研究室 06 · 表情篇</td><td>同一本书第 3 章应用篇。https://adminmrobo.github.io/drawing_lab_06/</td></tr><tr><td>[12]</td><td>Ahn Sangsun（2026）。结构优先的角色绘画研究室</td><td>第一个系列。结构·光·衣褶基础。https://adminmrobo.github.io/adminmrobo-structure_first_drawing_lab/</td></tr></tbody></table></div>
+<h3>示例值·说明用数字</h3>
+<p>表情向量（睁眼·眉头内侧·嘴角·张嘴）与六种情绪样本的值、八种情境与 24 张测试脸的波动、肌肉方向与肌肉强度公式、肉厚公式、辅助线比例、轮廓群的中心与第三轴、皱纹位置的年龄阈值（38·42·45·50·52·58·62 岁）与下垂公式（（年龄 − 30）÷ 50）、14 条线的长度·重要度、夸张倍率、单次误差 2px、明朗度分数公式、评审团分数、果蝇的判定，全部是为展示原理而设的示例值。实际的脸·作品·工具各不相同。实验中的脸是在页面内直接用数字绘制的简单图示。</p>
+<p>登场人物均为成年人。Haru·西娅·茉雅 20 多岁，Yu Yeongmi 30 多岁中段，博士为 30 多岁成年男性，作画老师 30 岁以上，师父 75 岁（故事中的设定）。博士 10 年后·20 年后的样貌均为推测。根据脸型·眼尾解读的性格印象只是绘画中的约定，不能凭脸判断真实人物的性格。</p>
+<p>角色名称·设定·图片未经著作权人 Ahn Sangsun 许可不得使用。角色图片：<a href="https://github.com/adminmrobo/fruitfly-lab-expressions">fruitfly-lab-expressions</a>。</p>
+<p>文 · Ahn Sangsun（M-Robo 公司 CEO） · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">作者介绍</a> · 2026-12-04 · v1.1</p>
+<p><a href="../index.html">目录</a> · <a href="../01_emotion.html">第 1 部</a> · <a href="../02_muscle.html">第 2 部</a> · <a href="../03_atari.html">第 3 部</a> · <a href="../04_shape_age.html">第 4 部</a> · <a href="../05_deform.html">第 5 部</a> · <a href="../06_failure_lab.html">第 6 部</a> · <a href="../practice/index.html">第 7 部 实战练习场</a> · <a href="https://github.com/adminmrobo/drawing_lab_10">仓库</a></p>
+</div></footer>
+<script src="../assets/panels.zh.js"></script>
+</body></html>
