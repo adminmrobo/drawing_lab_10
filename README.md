@@ -412,3 +412,6 @@ python3 build/check_missions.py  # 연습장 미션 (로컬 서버 8765)
 ```
 
 Bài viết · Ahn Sangsun (Giám đốc điều hành M-Robo) · Bản quyền tên · thiết lập · hình vẽ nhân vật thuộc về Ahn Sangsun.
+
+## 구조 분해 페이지
+완성 그림 6장을 구조로 분해해 겹쳐 보고, 프롬프트로 옮겨 다시 만드는 페이지: `structure.html` (`python3 build/structure_page.py`로 생성, `build.py`를 다시 돌린 뒤에는 이 파일도 다시 실행)
