@@ -50,13 +50,13 @@ All characters are adults (women in their twenties unless stated) with adult fac
 Broadcast-safe everyday clothing exactly as described; correct hands with five fingers; not resembling any real person or famous character; no text, letters, numbers or logos in the image."""
 NOTE = "The guide colors only label the parts: eyebrows, eyes and hair keep the character's own natural colors. Do not add glasses, accessories or hair strands that are not described below.\n"
 def prompt(it, guide):
-    kept = guide and (META.get("v1") or it.get("frb") is False)  # 이미 만든 B는 그때 쓴 문장 그대로 보여 준다
+    kept = guide and (META.get("v1") or it.get("frb") in (False, "fr"))  # 이미 만든 B는 그때 쓴 문장 그대로 보여 준다
     g = "The FIRST attached image is a structure guide (colored lines on white). Follow its positions, angles, sizes and framing exactly, but do NOT draw the guide lines, dots or colors in the final picture. " + it.get("guide_en", META["guide_en"]) + "\n" + ("" if kept else NOTE) if guide else ""
     r = "the SECOND attached image" if guide else "the attached image"
     match = "Match only the face and eye color of " + r + "; use the NEW hairstyle written here" if "HAIRSTYLE CHANGE" in it["who"] else "Match the face, hair, colors and accessories of " + r
     if it.get("refs"): match = "Match each character's face, hair, colors and accessories to the " + ("remaining" if guide else "") + " attached character images, in the order written here"; match = match.replace("  ", " ")
     size = "Illustration, wide 16:9 composition; keep the top and bottom 8 percent free of important parts because they will be trimmed." if WIDE else "Illustration, vertical 2:3."
-    end = END.replace("Plain off-white background.", it.get("bg", "Plain off-white background."))
+    end = (END if not META.get("art") else re.sub(r"Art style:.*?shading\.", lambda _: "Art style: " + it.get("art", META["art"]), END, count=1)).replace("Plain off-white background.", it.get("bg", "Plain off-white background."))
     return f"{size}\n{g}Character: {it['who']}. {match}; the clothes are as written here.\n" + "\n".join(f"{en}" for _, _, en in it["pr"]) + ("\n" + it["fr"] if it.get("fr") and not (kept and it.get("frb") is False) else "") + f"\n{it['fix'][1]}\n{end}"
 def result(it, s):
     k = f'{it["key"]}_{s}'; cap = {"a": "A · 문장만 넣은 결과", "b": "B · 문장과 구조도를 함께 넣은 결과"}[s]
@@ -128,11 +128,46 @@ def page():
 def guide_svg(it):
     a = 'width="1536" height="1024" viewBox="0 -62.5 1200 800"' if WIDE else f'width="1024" height="1536" viewBox="{it.get("vb",VB)}"'
     return f'<svg xmlns="http://www.w3.org/2000/svg" {a}><rect x="-10" y="-70" width="{IW+100}" height="{IH+200}" fill="#fff"/>{DEFS}{draw(it.get("g",it["s"]))}</svg>'
+DASH_CSS = """.sd{border-top:0;background:linear-gradient(180deg,#f3f8fb,#fff)}.sd-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:10px 20px;margin-bottom:16px}.sd-head h2{margin:0 0 4px}.sd-head p{margin:0;max-width:640px}
+.sd-all{display:inline-flex;align-items:center;min-height:48px;padding:10px 20px;border-radius:10px;background:var(--navy);color:#fff;font-weight:700;text-decoration:none}.sd-all:hover{background:var(--blue)}
+.sd-g{display:grid;grid-template-columns:minmax(0,370px) minmax(0,1fr);gap:18px;align-items:start}.sd-w .sd-g{grid-template-columns:1fr}
+.sd-st{border:1px solid var(--rule);border-radius:14px;overflow:hidden;background:#fff}.sd-v{position:relative;display:block;aspect-ratio:2/3;background:#fff}.sd-w .sd-v{aspect-ratio:16/9}.sd-v svg{position:absolute;inset:0;width:100%;height:100%;opacity:0;visibility:hidden}.sd-v svg.on{opacity:1;visibility:visible}.sd-v image,.sd-v .ln{transition:opacity .7s}
+.sd-c{display:flex;align-items:center;gap:10px;padding:10px 12px;border-top:1px solid var(--rule)}.sd-c b{flex:1;min-width:0;line-height:1.35}.sd-c b span{display:block;font-weight:500;font-size:14px;color:var(--teal)}.sd-p{font:inherit;min-width:76px;min-height:44px;border:1px solid var(--rule);border-radius:9px;background:#fff;color:var(--text);cursor:pointer}
+.sd-m{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;list-style:none;margin:0;padding:0}.sd-m li{margin:0}.sd-m a{display:block;height:100%;border:2px solid var(--rule);border-radius:12px;overflow:hidden;background:#fff;color:inherit;text-decoration:none;transition:border-color .2s,transform .2s}.sd-m a:hover,.sd-m a:focus-visible{border-color:var(--blue);transform:translateY(-3px)}.sd-m a.on{border-color:var(--teal)}.sd-m svg{display:block;width:100%;aspect-ratio:1/1;background:var(--panel)}.sd-w .sd-m svg{aspect-ratio:16/9}.sd-m span{display:block;padding:8px 10px;font-size:15px;font-weight:700;line-height:1.4}
+nav.top .links a.sd-nav{color:var(--navy);font-weight:700}
+@media(max-width:820px){.sd-g{grid-template-columns:1fr}.sd-st{max-width:420px;width:100%;margin:0 auto}.sd-w .sd-st{max-width:none}.sd-m{grid-template-columns:repeat(2,minmax(0,1fr))}.sd-all{width:100%;justify-content:center}}@media(prefers-reduced-motion:reduce){.sd-m a,.sd-v image,.sd-v .ln{transition:none}.sd-m a:hover{transform:none}}"""
+DASH_JS = """(function(){var R=document.getElementById('structure-link');if(!R)return;var V=[].slice.call(R.querySelectorAll('.sd-v svg')),A=[].slice.call(R.querySelectorAll('.sd-m a')),T=R.querySelector('.sd-c b'),B=R.querySelector('.sd-p'),L=R.querySelector('.sd-v'),still=matchMedia('(prefers-reduced-motion:reduce)').matches,play=!still,seen=false,k=0,tm=[],an=[];
+function load(){R.querySelectorAll('image[data-h]').forEach(function(e){e.setAttribute('href',e.dataset.h);e.removeAttribute('data-h')})}
+function stop(){tm.forEach(clearTimeout);an.forEach(function(a){a.cancel()});tm=[];an=[]}
+function say(i,t){T.innerHTML='';T.appendChild(document.createTextNode(A[i].textContent.trim()));var s=document.createElement('span');s.textContent=t;T.appendChild(s)}
+function draw(g){[].forEach.call(g.querySelectorAll('path,polygon,ellipse,circle'),function(e,n){if(!e.animate)return;var d=Math.min(n*90,1500),o={duration:700,delay:d,fill:'backwards',easing:'ease-out'};if(e.tagName=='circle'||e.hasAttribute('stroke-dasharray')||e.hasAttribute('marker-end'))an.push(e.animate([{opacity:0},{opacity:1}],o));else{e.setAttribute('pathLength',1);an.push(e.animate([{strokeDasharray:'1 1',strokeDashoffset:1,fillOpacity:0},{strokeDasharray:'1 1',strokeDashoffset:0}],o))}})}
+function show(i){stop();k=i;var s=V[i],o=s.querySelector('.o'),l=s.querySelector('.ln'),b=s.querySelector('.b');V.forEach(function(e){e.classList.toggle('on',e==s)});A.forEach(function(e,n){e.classList.toggle('on',n==i)});L.href=A[i].href;
+if(!play){o.style.opacity=.5;l.style.opacity=1;if(b)b.style.opacity=0;say(i,'그림에 구조를 겹친 모습');return}
+o.style.opacity=1;l.style.opacity=0;if(b)b.style.opacity=0;say(i,'1. 완성 그림');
+tm.push(setTimeout(function(){say(i,'2. 구조를 찾는 중');o.style.opacity=.45;l.style.opacity=1;draw(l)},1500));tm.push(setTimeout(function(){say(i,'3. 구조만 남기기');o.style.opacity=0},4300));
+if(b)tm.push(setTimeout(function(){say(i,'4. 다른 인물로 다시 만들기');b.style.opacity=1;l.style.opacity=.0},6000));tm.push(setTimeout(function(){show((i+1)%V.length)},b?8800:6300))}
+A.forEach(function(a,i){function f(){load();if(k!=i||!play)show(i)}a.addEventListener('mouseenter',f);a.addEventListener('focus',f)});
+B.addEventListener('click',function(){play=!play;B.textContent=play?'멈추기':'움직이기';show(k)});if(still)B.textContent='움직이기';
+if(!('IntersectionObserver' in window)){load();show(0);return}
+new IntersectionObserver(function(e){if(e[0].isIntersecting){load();if(!seen){seen=true;show(k)}}else if(seen){seen=false;stop()}},{rootMargin:'120px'}).observe(R)})();"""
+def dash():
+    st, me = "", ""
+    for it in ITEMS:
+        x, y, w, h = (it.get("vb") or VB).split(); k = it["key"]; box = f'x="{x}" y="{y}" width="{w}" height="{h}"'
+        b = f'<image class="b" data-h="assets/img/{k}_b.webp" {box} style="opacity:0"/>' if os.path.exists(os.path.join(ROOT, "assets", "img", k + "_b.webp")) else ""
+        st += f'<svg viewBox="{x} {y} {w} {h}" aria-hidden="true"><image class="o" data-h="assets/img/{it["img"]}.webp" x="0" y="0" width="{IW}" height="{IH}"/><g class="ln" id="sdg-{it["id"]}">{draw(it["s"])}</g>{b}</svg>'
+        me += f'<li><a href="structure.html#{it["id"]}"><svg viewBox="{x} {y} {w} {h}" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><image data-h="assets/img/{it["img"]}.webp" x="0" y="0" width="{IW}" height="{IH}" opacity=".62"/>{draw(it["s"])}</svg><span>{E(it["name"].split(" — ")[0])}</span></a></li>'
+    return f"""<section id="structure-link" class="sd{' sd-w' if WIDE else ''}"><style>{DASH_CSS}</style><div class="wrap"><div class="sd-head"><div><h2>구조 분해 — 완성 그림이 선으로 풀리는 과정</h2><p>{E(META["desc"])}</p></div><a class="sd-all" href="structure.html">그림 {len(ITEMS)}장 모두 보기</a></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">{DEFS}</svg>
+<div class="sd-g"><div class="sd-st"><a class="sd-v" href="structure.html" aria-label="지금 보이는 그림의 구조 분해로 가기">{st}</a><div class="sd-c"><b>구조 분해</b><button class="sd-p" type="button">멈추기</button></div></div><ul class="sd-m">{me}</ul></div></div><script>{DASH_JS}</script></section>"""
 def link():
+    """첫 화면: 위쪽 메뉴에 '구조 분해'를 넣고, 머리글 바로 아래에 움직이는 메뉴를 놓는다."""
     p = os.path.join(ROOT, "index.html"); t = open(p, encoding="utf-8").read()
     t = re.sub(r"<!-- structure:link -->.*?<!-- /structure:link -->\n?", "", t, flags=re.S)
-    b = f'<!-- structure:link --><section id="structure-link"><div class="wrap"><h2>구조 분해 — 그림 {len(ITEMS)}장을 뜯어보고 다시 만들기</h2><p>{E(META["desc"])}</p><p><a class="btn" href="structure.html"><b>구조 분해 페이지 열기</b></a></p></div></section><!-- /structure:link -->\n'
-    assert t.count('<section id="map">') == 1
-    open(p, "w", encoding="utf-8").write(t.replace('<section id="map">', b + '<section id="map">'))
+    t = re.sub(r"<!-- structure:nav -->.*?<!-- /structure:nav -->", "", t, flags=re.S)
+    n = t.index('</header>', t.index('<header class="hero">')) + len('</header>'); m = '<div class="links">'; assert t.count(m) == 1
+    t = t[:n] + "\n<!-- structure:link -->" + dash() + "<!-- /structure:link -->\n" + t[n:].lstrip("\n")
+    t = t.replace(m, m + '<!-- structure:nav --><a class="sd-nav" href="#structure-link">구조 분해</a><!-- /structure:nav -->')
+    open(p, "w", encoding="utf-8").write(t)
 if __name__ == "__main__":
     open(os.path.join(ROOT, "structure.html"), "w", encoding="utf-8").write(page()); link(); print(META["repo"], len(ITEMS))
