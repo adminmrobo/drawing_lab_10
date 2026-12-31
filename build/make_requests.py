@@ -17,7 +17,7 @@ CH = {
  "sia": "Sia (adult intern in her twenties, long jet-black hair, no hair accessories, gray eyes, small silver earrings)",
  "moa": "Moa (adult intern in her twenties, long ash-beige hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes)",
  "doctor": "the Professor (adult male scientist in his thirties, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, round glasses)",
- "teacher": "the Drawing Teacher (adult woman in her late thirties, slim build, dark navy straight bob haircut, a yellow pencil tucked behind her right ear, no glasses)",
+ "teacher": "the Drawing Teacher (adult woman in her late twenties, slim build, dark navy straight bob haircut, a yellow pencil tucked behind her right ear, no glasses)",
  "yeongmi": "Yeongmi (reviewer, woman in her mid-thirties with smooth skin and no wrinkles, dyed silver-gray side-parted bob, small gold earrings, calm intelligent eyes)",
  "master": "the Master (the Professor's old teacher, slender tall man about 75 years old, white hair combed straight back, short neat white beard, sharp kind eyes, half-moon reading glasses hanging on a cord at his chest, NOT worn; lean face, not round)",
  "fly": "the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, tiny white lab coat, translucent wings)",
