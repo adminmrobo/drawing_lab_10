@@ -52,7 +52,33 @@
     "w": 270,
     "h": 270
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "A pouting face. The lowered inner eyebrows alone already show the mood.",
+    "In \"Adjust one by one\", return the eyebrow \"Tilt\" to 0 and see how much of the expression disappears."
+   ],
+   "zh": [
+    "赌气的脸。仅仅眉毛内侧下压，就能读出心情。",
+    "在“逐项调整”中把眉毛的“倾斜”恢复为 0，看表情消失多少。"
+   ],
+   "ja": [
+    "すねた顔です。眉の内側が下がっただけでも気分が読み取れます。",
+    "「一つずつ調節する」で眉の「傾き」を0に戻し、表情がどれだけ消えるか見てください。"
+   ],
+   "uz": [
+    "Arazlagan yuz. Qoshlar ichining tushishi bilanoq kayfiyat bilinadi.",
+    "«Birma-bir sozlash»da qosh «Qiyalik»ini 0 ga qaytarib, ifoda qancha yoʻqolishini koʻring."
+   ],
+   "ru": [
+    "Надутое лицо. Настроение видно уже по опущенным внутренним краям бровей.",
+    "В «Настроить по отдельности» верните «Наклон» бровей к 0 и посмотрите, сколько выражения исчезнет."
+   ],
+   "vi": [
+    "Khuôn mặt dỗi. Chỉ cần đầu trong lông mày hạ xuống là đọc được tâm trạng.",
+    "Ở \"Chỉnh từng phần\", đưa \"Độ nghiêng\" lông mày về 0 và xem biểu cảm mất đi bao nhiêu."
+   ]
+  }
  },
  "02_muscle.html": {
   "see": "놀란 얼굴입니다. 눈썹과 눈, 입은 움직였지만 귀와 머리선은 그대로입니다.",
@@ -107,7 +133,33 @@
     "w": 270,
     "h": 270
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "A surprised face. The eyebrows, eyes and mouth moved, but the ears and hairline stayed.",
+    "Switch \"Strength\" between 0% and 100% and sort the parts that move from those that stay."
+   ],
+   "zh": [
+    "惊讶的脸。眉、眼、嘴动了，耳朵和发际线没有动。",
+    "在 0% 和 100% 之间切换“强度”，区分会动和不动的部位。"
+   ],
+   "ja": [
+    "驚いた顔です。眉・目・口は動きましたが、耳と髪の生え際はそのままです。",
+    "「強さ」を0%と100%に交互に変え、動く所と止まっている所を分けてみてください。"
+   ],
+   "uz": [
+    "Hayratli yuz. Qosh, koʻz va ogʻiz siljigan, quloq va soch chizigʻi esa oʻz joyida.",
+    "«Kuchi»ni 0% va 100% orasida almashtirib, harakatlanadigan va qoʻzgʻalmas joylarni ajrating."
+   ],
+   "ru": [
+    "Удивлённое лицо. Брови, глаза и рот сдвинулись, а уши и линия волос на месте.",
+    "Переключайте «Силу» между 0% и 100% и разделите, что движется, а что стоит."
+   ],
+   "vi": [
+    "Khuôn mặt ngạc nhiên. Lông mày, mắt, miệng đã động, còn tai và đường chân tóc vẫn nguyên.",
+    "Đổi \"Cường độ\" qua lại 0% và 100%, phân biệt chỗ động và chỗ đứng yên."
+   ]
+  }
  },
  "03_atari.html": {
   "see": "비스듬히 위에서 내려다본 얼굴입니다. 이마가 넓어지고 턱이 짧아집니다.",
@@ -162,6 +214,32 @@
     "w": 270,
     "h": 270
    }
-  ]
+  ],
+  "tr": {
+   "en": [
+    "A face seen at an angle from above. The forehead widens and the chin shortens.",
+    "Set \"Up/down\" to -28 degrees and compare the face seen from below."
+   ],
+   "zh": [
+    "斜上方俯视的脸。额头变宽，下巴变短。",
+    "把“上下”设为 -28 度，与仰视的脸比较。"
+   ],
+   "ja": [
+    "斜め上から見下ろした顔です。額が広く、顎が短くなります。",
+    "「上下」を-28度に変えて、見上げた顔と比べてください。"
+   ],
+   "uz": [
+    "Yuqoridan qiya koʻrilgan yuz. Peshona kengayib, iyak qisqaradi.",
+    "«Yuqori/past»ni -28 darajaga qoʻyib, pastdan koʻrilgan yuz bilan solishtiring."
+   ],
+   "ru": [
+    "Лицо сверху вполоборота. Лоб шире, подбородок короче.",
+    "Поставьте «Вверх/вниз» на -28 градусов и сравните с лицом снизу."
+   ],
+   "vi": [
+    "Khuôn mặt nhìn chéo từ trên. Trán rộng ra và cằm ngắn lại.",
+    "Đặt \"Lên/xuống\" ở -28 độ và so với khuôn mặt nhìn từ dưới lên."
+   ]
+  }
  }
 }
