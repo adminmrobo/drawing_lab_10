@@ -45,7 +45,7 @@
 ## 원리와 출처
 스튜디오 하드 디럭스 『デジタルツールで描く！感情があふれ出るキャラの表情の描き方』(マイナビ) 1장 기본편(p.16~44)에서 원리만 가져왔습니다. 책의 그림·문장·도식·구성 순서는 옮기지 않았고, 어린이·학생 얼굴 예시는 쓰지 않았습니다. 그 밖의 출처는 각 페이지 바닥글에 있습니다. 모든 숫자는 설명용 예시값입니다.
 
-- 인형으로 직접 돌려 보기: 1·2·3부 끝에 그 부의 자세나 표정을 한 일곱 인형을 두고 [캐릭터 엔진](https://adminmrobo.github.io/drawing_lab_engine_part01/)의 같은 장면으로 연결합니다(한국어판). 자료 `build/dolls.json`, 그림 `assets/dolls/`, 넣는 코드 `build/add_dolls.py`
+- 인형으로 직접 돌려 보기: 1·2·3부 끝에 그 부의 자세나 표정을 한 일곱 인형을 두고 [캐릭터 엔진](https://adminmrobo.github.io/drawing_lab_engine_part01/)의 같은 장면으로 연결합니다(한국어판과 여섯 외국어판). 자료 `build/dolls.json`, 그림 `assets/dolls/`, 넣는 코드 `build/add_dolls.py`
 
 ## 빌드와 점검
 ```
