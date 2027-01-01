@@ -268,3 +268,5 @@ nav.top .i18n-pick select{max-width:34vw}
 .tally{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}
 .tally div{padding:12px;border-radius:12px;background:#f4f7fa;text-align:center}
 .tally b{display:block;font-size:28px}
+
+.kg-item,.kg-item div{overflow-wrap:anywhere}

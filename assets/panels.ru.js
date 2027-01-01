@@ -157,12 +157,12 @@ function toFace(v){return {eye:v[0],brow:v[1],corner:v[2],open:v[3]};}
 function EV(k){return M.EMO[k][1];}
 function ENAME(k){return M.EMO[k][0];}
 function nearestE(v,dims,keys){keys=keys||M.SIX;var b=null,bd=1e9;keys.forEach(function(k){var d=d4(v,EV(k),dims);if(d<bd){bd=d;b=k;}});return [b,bd];}
-function judgeLine(win,txt){var who={T:['Учитель рисования','#22305c'],R:['АбаБот','#e8731a'],H:['Вместе','#0f8f84']}[win];return '<div style="margin-top:6px;padding:6px 10px;border-radius:8px;background:#f4f7fa"><b style="color:'+who[1]+'">Вердикт дрозофилы → '+who[0]+'</b> · '+txt+'</div>';}
+function judgeLine(win,txt){var who={T:['Учительница рисования','#22305c'],R:['АбаБот','#e8731a'],H:['Вместе','#0f8f84']}[win];return '<div style="margin-top:6px;padding:6px 10px;border-radius:8px;background:#f4f7fa"><b style="color:'+who[1]+'">Вердикт дрозофилы → '+who[0]+'</b> · '+txt+'</div>';}
 
 /* 목차: 얼굴 조종판 */
 P.p0_face=function(h){var c=ctl(h);function up(){var v=[rv(h,'eye'),rv(h,'brow'),rv(h,'corner'),rv(h,'open')];var s=svgOf(h,640,330);bg(s,640,330);
   faceArt(s,170,140,80,{eye:v[0],brow:v[1],corner:v[2],open:v[3],who:rv(h,'who'),yaw:rv(h,'yaw'),guide:rv(h,'guide')});
-  var n=nearestE(v);ktxt(s,340,60,'Что видит учитель рисования',{size:14,fill:'#22305c',weight:700});
+  var n=nearestE(v);ktxt(s,340,60,'Что видит учительница рисования',{size:14,fill:'#22305c',weight:700});
   wtxt(s,340,84,(v[1]<-0.4?'Внутренние концы бровей опущены, межбровье напряжено. ':v[1]>0.5?'Внутренние концы бровей подняты. ':'Брови расслаблены. ')+(v[2]>0.4?'Уголки рта подняты.':v[2]<-0.3?'Уголки рта опущены.':'Рот ровный.'),26,18,{size:12.5,fill:C.ink});
   ktxt(s,340,170,'Что видит АбаБот',{size:14,fill:C.orange,weight:700});ktxt(s,340,194,'Вектор выражения '+vtxt4(v),{size:12.5,fill:C.ink});
   ktxt(s,340,216,'Ближайшая базовая эмоция: '+ENAME(n[0])+' (расстояние '+num(n[1],3)+')',{size:12.5,fill:C.ink});
@@ -387,7 +387,7 @@ function emoDesk(){var S=document.getElementById('emo');if(!S)return;var touched
     board(S.querySelector('.board'),[['Цель '+ENAME(t)+': расстояние до 0.25 ('+num(d,3)+')',d<=0.25?'верно':'ещё нет',d<=0.25],['Ближайшая эмоция — '+ENAME(t)+' (сейчас '+ENAME(n[0])+')',n[0]===t?'верно':'ещё нет',n[0]===t]]);
     var s=sv(S,'.g1',430,300,'Моё выражение');faceArt(s,215,120,72,Object.assign(toFace(v),{who:'haru'}));ktxt(s,215,280,'Моё выражение '+vtxt4(v),{size:12.5,anchor:'middle',fill:C.ink});
     var s2=sv(S,'.g2',430,300,'Целевой образец');faceArt(s2,215,120,72,Object.assign(toFace(EV(t)),{who:'haru'}));ktxt(s2,215,280,'Цель: '+ENAME(t)+' '+vtxt4(EV(t)),{size:12.5,anchor:'middle'});
-    say(S.querySelector('.talk'),[ok?['teacher','e01','Учитель рисования','Хорошо, читается как '+ENAME(t)+'. В следующий раз добавьте строку о причине (ситуации).']:['jupanbot','e16','АбаБот','Расстояние '+num(d,3)+'! Начните с числа, которое отличается сильнее всего. Больше всего говорят брови.']]);
+    say(S.querySelector('.talk'),[ok?['teacher','e01','Учительница рисования','Хорошо, читается как '+ENAME(t)+'. В следующий раз добавьте строку о причине (ситуации).']:['jupanbot','e16','АбаБот','Расстояние '+num(d,3)+'! Начните с числа, которое отличается сильнее всего. Больше всего говорят брови.']]);
     missions(S.querySelector('.missions'),[!!hit.joy,!!hit.fear,Object.keys(hit).length>=6],touched);}
   wire(S,upd);upd();}
 
@@ -414,7 +414,7 @@ function atariDesk(){var S=document.getElementById('atari');if(!S)return;var tou
     var ey=cy+Math.sin(rad(pit))*r*0.55;pth(s,'M'+P2(cx-r,ey)+' Q'+P2(cx,ey+Math.sin(rad(pit))*r*0.9)+' '+P2(cx+r,ey),{stroke:PC.guide,w:2,dash:'6 4'});
     var eyY=ear==='up'?ey-22:ear==='down'?ey+22:ey;el('ellipse',{cx:cx+r*0.92*(off>0.5?-1:1)*(1-off*0.3),cy:eyY,rx:9,ry:15,fill:'#f6d6be',stroke:PC.ink,'stroke-width':2},s);ktxt(s,215,288,'Розовый пунктир = мои средняя линия и линия глаз',{size:12.5,anchor:'middle'});
     var s2=sv(S,'.g2',430,300,'Эталонное лицо');faceArt(s2,215,130,80,{who:'sia',yaw:yaw,pitch:pit,guide:true});
-    say(S.querySelector('.talk'),[o1&&o2?['teacher','e01','Учитель рисования','Линии хорошо легли на шар. Теперь по ним можно ставить глаза, нос и рот.']:['jupanbot','e16','АбаБот',!o1?'Средняя линия смещается на радиус × sin(угол).':'Взгляд сверху — уши выше, взгляд снизу — уши ниже.']]);
+    say(S.querySelector('.talk'),[o1&&o2?['teacher','e01','Учительница рисования','Линии хорошо легли на шар. Теперь по ним можно ставить глаза, нос и рот.']:['jupanbot','e16','АбаБот',!o1?'Средняя линия смещается на радиус × sin(угол).':'Взгляд сверху — уши выше, взгляд снизу — уши ниже.']]);
     missions(S.querySelector('.missions'),[!!yaws[30],Object.keys(yaws).length>=3,!!ears.up&&!!ears.down],touched);}
   wire(S,upd);upd();}
 
@@ -426,7 +426,7 @@ function ageDesk(){var S=document.getElementById('age');if(!S)return;var touched
     board(S.querySelector('.board'),[['Провисание = (возраст − 30) ÷ 50 = '+num(want,2)+' (ваше значение '+num(sg,2)+')',c1?'верно':'ещё нет',c1],['Места морщин '+wantN+' (ваше значение '+wn+')',c2?'верно':'ещё нет',c2],['Выделение костей '+(wantB?'вкл.':'выкл.'),c3?'верно':'ещё нет',c3]]);
     var s=sv(S,'.g1',430,300,'Мой рисунок');var fake=wn>0?WRK[Math.min(6,wn-1)][2]:20;faceArt(s,215,120,72,{who:A[2],wr:true,ageYears:fake,age:sg,bones:bone?sg+0.3:0});ktxt(s,215,285,A[0],{size:12.5,anchor:'middle',fill:C.ink});
     var s2=sv(S,'.g2',430,300,'Карта морщин');M.WRK.forEach(function(r,i){var on=age>=r[2];ktxt(s2,40,40+i*32,(on?'● ':'○ ')+r[1]+' ('+r[2]+' лет и старше)',{size:13,fill:on?C.ink:C.muted,weight:on?700:'normal'});});
-    say(S.querySelector('.talk'),[ok?['master','e01','Наставник','Верно, возраст рисуют количеством, направлением и костями.']:w==='yeongmi'&&wn>0?['yeongmi','e01','Ю Ёнми','Мне около 35. Не добавляйте ни одной морщины.']:['teacher','e01','Учитель рисования','Подберите провисание числом и решите, выделять ли кости.']]);
+    say(S.querySelector('.talk'),[ok?['master','e01','Наставник','Верно, возраст рисуют количеством, направлением и костями.']:w==='yeongmi'&&wn>0?['yeongmi','e01','Ю Ёнми','Мне около 35. Не добавляйте ни одной морщины.']:['teacher','e01','Учительница рисования','Подберите провисание числом и решите, выделять ли кости.']]);
     missions(S.querySelector('.missions'),[!!hit.yeongmi,!!hit.doctor10,Object.keys(hit).length>=3],touched);}
   wire(S,upd);upd();}
 /* ===================== 퀴즈·지식 색인·꾸러미 ===================== */
@@ -469,4 +469,35 @@ var q=0;function run(){q=0;document.querySelectorAll('svg text').forEach(fit);}
 function later(){if(!q)q=requestAnimationFrame(run);}
 if(window.MutationObserver)new MutationObserver(later).observe(document.documentElement,{childList:true,subtree:true,characterData:true});
 window.addEventListener('load',later);window.addEventListener('resize',later);later();
+})();
+
+/* ---------- 외국어판: 그림 안 글자가 상자·옆 글자·그림 밖으로 넘치면 글자 크기만 줄인다 ---------- */
+(function(){
+  var T=0;
+  function bb(e){try{return e.getBBox();}catch(x){return null;}}
+  function shrink(t,k){var b=+t.dataset.fs0||parseFloat(getComputedStyle(t).fontSize)||12;t.dataset.fs0=b;var c=parseFloat(t.style.fontSize)||b;t.style.fontSize=Math.max(b*0.55,c*k).toFixed(2)+'px';}
+  function one(svg){
+    var vb=svg.viewBox&&svg.viewBox.baseVal;if(!vb||!vb.width||!svg.getClientRects().length)return;
+    var ts=[].slice.call(svg.querySelectorAll('text')).filter(function(t){return !t.closest('[transform],defs')&&t.textContent.trim().length>1;});if(!ts.length)return;
+    var rs=[].slice.call(svg.querySelectorAll('rect')).filter(function(r){return !r.closest('[transform],defs');}).map(bb).filter(function(r){return r&&r.width>24&&r.height>12&&r.height<90&&r.width<vb.width*0.8;});
+    ts.forEach(function(t){t.style.fontSize='';
+      var b=bb(t);if(!b||!b.width)return;
+      var L=vb.x+2,R=vb.x+vb.width-2,an=getComputedStyle(t).textAnchor,x=an==='middle'?b.x+b.width/2:an==='end'?b.x+b.width:b.x;
+      var room=an==='middle'?2*Math.min(x-L,R-x):an==='end'?x-L:R-x;if(room>20&&b.width>room)shrink(t,room/b.width);
+      b=bb(t);var cy=b.y+b.height/2;
+      rs.forEach(function(r){if(cy<r.y||cy>r.y+r.height||x<r.x-1||x>r.x+r.width+1)return;if(an!=='middle'&&b.width>r.width*2.2)return;
+        var w=an==='middle'?2*Math.min(x-r.x,r.x+r.width-x)-4:an==='end'?x-r.x-3:r.x+r.width-x-3;
+        if(w>r.width*0.5&&b.width>w){shrink(t,w/b.width);b=bb(t);}});
+    });
+    for(var n=0;n<3;n++){var B=ts.map(bb),hit=false;
+      for(var i=0;i<ts.length;i++)for(var j=i+1;j<ts.length;j++){var p=B[i],q=B[j];if(!p||!q)continue;
+        var oy=Math.min(p.y+p.height,q.y+q.height)-Math.max(p.y,q.y),ox=Math.min(p.x+p.width,q.x+q.width)-Math.max(p.x,q.x);
+        if(oy>Math.min(p.height,q.height)*0.5&&ox>-4&&ox<Math.min(p.width,q.width)*0.9){var k=Math.max(0.7,1-(ox+6)/(p.width+q.width));shrink(ts[i],k);shrink(ts[j],k);B[i]=bb(ts[i]);B[j]=bb(ts[j]);hit=true;}}
+      if(!hit)break;}
+  }
+  function run(){T=0;document.querySelectorAll('svg[viewBox]').forEach(function(s){if(s.querySelector('text'))one(s);});}
+  function ask(){if(!T)T=requestAnimationFrame(run);}
+  ['input','change','click'].forEach(function(e){document.addEventListener(e,ask);});
+  window.addEventListener('load',function(){ask();setTimeout(ask,400);});if(document.fonts&&document.fonts.ready)document.fonts.ready.then(ask);
+  if('IntersectionObserver' in window)document.addEventListener('DOMContentLoaded',function(){var o=new IntersectionObserver(function(es){if(es.some(function(e){return e.isIntersecting;}))ask();});document.querySelectorAll('.panel,.scene').forEach(function(p){o.observe(p);});});
 })();
